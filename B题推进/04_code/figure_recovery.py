@@ -24,7 +24,7 @@ def main():
         fig = plt.figure(figsize=(10.8,4.95),layout='constrained')
         grid = fig.add_gridspec(2,3,height_ratios=[2.0,1.0])
         casts = fig.add_subplot(grid[0,:])
-        fig.suptitle('Causal replanning protects the first two casts',ha='left',x=.08,y=1.055,fontsize=17,fontweight='bold')
+        fig.suptitle('Replanning shortens the casting interruption',ha='left',x=.08,y=1.055,fontsize=17,fontweight='bold')
         casts.set_title('Affected casting campaign 6A0526 · CC1 occupied intervals',loc='left',fontsize=11,fontweight='bold')
         labels = ['Nominal','Blanket shift','Rail-aware replanning']
         for i,run in enumerate(runs):
@@ -65,7 +65,7 @@ def main():
         out = HERE/'figures'
         out.mkdir(exist_ok=True)
         for extension in ('pdf','svg','png'):
-            fig.savefig(out/f'rolling_recovery_shock8.{extension}',bbox_inches='tight',pad_inches=.12,dpi=240)
+            fig.savefig(out/f'rolling_recovery_shock8_v2.{extension}',bbox_inches='tight',pad_inches=.12,dpi=240)
 
 
 if __name__ == '__main__':

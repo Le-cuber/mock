@@ -141,8 +141,8 @@
     "unresolved_rows": 1,
     "failure_relaxed_wait_changes": {
       "S2 match-up": 21.5,
-      "S3 re-optimise": 33.833333333333336,
-      "S1 right-shift": 1725.4166666666667
+      "S1 right-shift": 1725.4166666666667,
+      "S3 re-optimise": 33.833333333333336
     }
   },
   "directly_verified": {
