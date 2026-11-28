@@ -191,6 +191,21 @@
       "min_clearance_m": 5.0,
       "max_speed_m_per_min": 60.0
     },
+    "repaired_35_hint": {
+      "heats": 35,
+      "crane_tasks": 183,
+      "facility_intervals": 148,
+      "consecutive_handoffs": 28,
+      "nonzero_handoffs": 0,
+      "total_positive_handoff_minutes": 0,
+      "release_offset_minutes": 17014,
+      "late_task_count": 9,
+      "makespan_minute": 1029,
+      "knots": 319,
+      "profile_anchor_checks": 514,
+      "min_clearance_m": 5.0,
+      "max_speed_m_per_min": 60.0
+    },
     "repaired_5_exact": {
       "heats": 5,
       "crane_tasks": 26,
@@ -206,6 +221,12 @@
       "min_clearance_m": 5.0,
       "max_speed_m_per_min": 60.0
     }
+  },
+  "fixed_schedule_20_heat_margin": {
+    "5m_50m_min": false,
+    "5m_55m_min": true,
+    "5m_60m_min": true,
+    "6m_60m_min": false
   },
   "local_relaxations": {
     "relaxed_12": {

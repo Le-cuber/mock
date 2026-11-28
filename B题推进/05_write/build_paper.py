@@ -1,9 +1,10 @@
 from pathlib import Path
 from xml.sax.saxutils import escape
+import csv
 import re
 
 from PIL import Image as PILImage
-from reportlab.graphics.shapes import Drawing, Line, Rect, String, Polygon
+from reportlab.graphics.shapes import Circle, Drawing, Line, Rect, String, Polygon, PolyLine
 from reportlab.lib.colors import HexColor, white
 from reportlab.lib.enums import TA_CENTER
 from reportlab.lib.styles import ParagraphStyle
@@ -135,12 +136,48 @@ def process():
     return diagram
 
 
+def buffer_policy():
+    path = ROOT/"02_analyse/dispatch_buffer_policy.csv"
+    with path.open(encoding="utf-8", newline="") as stream:
+        rows = [row for row in csv.DictReader(stream) if row["group"] == "held_out"]
+    result = Drawing(WIDTH, 130)
+    left, right = 43, 317
+    bottom, top = 25, 105
+    x = lambda delay: left+(right-left)*delay/20
+    y = lambda count: bottom+(top-bottom)*count/256
+    result.add(String(0, 118, "Paths out of 256", fontName="Arial Bold", fontSize=8.5, fillColor=SLATE))
+    for count in [0, 64, 128, 192, 256]:
+        result.add(Line(left, y(count), right, y(count), strokeColor=RULE, strokeWidth=.5))
+        result.add(String(left-8, y(count)-2.5, str(count), fontName="Arial", fontSize=8,
+                          fillColor=SLATE, textAnchor="end"))
+    for row in rows:
+        delay = int(row["buffer_min"])
+        result.add(String(x(delay), 15, str(delay), fontName="Arial", fontSize=8, fillColor=SLATE,
+                          textAnchor="middle"))
+    result.add(String((left+right)/2, 1, "Planned hold at start of campaign (min)", fontName="Arial", fontSize=8.3,
+                      fillColor=SLATE, textAnchor="middle"))
+    for key, label, color, legend_y in (
+        ("delivery_deadlines_met", "All delivery windows met", SLATE, 100),
+        ("gap_free", "All casting handoffs continuous", BLUE, 61),
+    ):
+        points = [(x(int(row["buffer_min"])), y(int(row[key]))) for row in rows]
+        result.add(PolyLine(points, strokeColor=color, strokeWidth=1.4))
+        for i, (px, py) in enumerate(points):
+            result.add(Circle(px, py, 2.3, fillColor=color, strokeColor=None))
+            if i in [0, 3, 5]:
+                result.add(String(px, py+7, rows[i][key], fontName="Arial Bold", fontSize=8, fillColor=color,
+                                  textAnchor="middle"))
+        result.add(Line(335, legend_y, 351, legend_y, strokeColor=color, strokeWidth=1.2))
+        result.add(String(357, legend_y-2.5, label, fontName="Arial", fontSize=8.9, fillColor=color))
+    return result
+
+
 FIGURES = {
     "matched": (ROOT/"02_analyse/figures/matched_cast_starts.png", 210),
-    "trajectory": (ROOT/"04_code/figures/rail_witness_20heats.png", 245),
+    "trajectory": (ROOT/"04_code/figures/rail_witness_20heats.png", 345),
     "motion": (ROOT/"02_analyse/figures/motion_and_variability.png", 180),
     "disrupt": (ROOT/"02_analyse/figures/disruption_strategies.png", 153),
-    "sync": (ROOT/"02_analyse/figures/fixed_policy_synchronization.png", 184),
+    "sync": (ROOT/"02_analyse/figures/fixed_policy_synchronization.png", 168),
     "shock": (ROOT/"04_code/figures/rolling_recovery_shock8.png", 211),
 }
 
@@ -183,7 +220,7 @@ def create_pdf(destination):
                 story.append(paragraph(block_text[10:], "equation"))
             elif block_text.startswith("@"):
                 key = block_text[1:]
-                graphic = {"flow": flow, "process": process}.get(key)
+                graphic = {"flow": flow, "process": process, "buffer": buffer_policy}.get(key)
                 figure = graphic() if graphic else make_image(key)
                 caption = next(iterator)
                 story.append(KeepTogether([figure, paragraph(caption, "caption")]))

@@ -337,7 +337,9 @@ def shift_tail(rows, moment, delay):
     output = []
     for row in rows:
         offset = delay if int(row['start_min']) >= moment else 0
-        output.append({**row,'start_min':int(row['start_min'])+offset,'end_min':int(row['end_min'])+offset})
+        start,end = int(row['start_min'])+offset,int(row['end_min'])+offset
+        output.append({**row,'start_min':start,'end_min':end,
+                       'start_clock':f'{start//60:02d}:{start%60:02d}','end_clock':f'{end//60:02d}:{end%60:02d}'})
     return output
 
 

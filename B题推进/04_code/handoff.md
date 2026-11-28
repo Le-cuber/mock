@@ -36,7 +36,9 @@
 
 `rail.py` 复用团队 `code_01_ladle_scheduling_solver_v3.py` 的生产模型，在相同分钟分辨率加禁用起吊偏移区间。对每一对已选择车号的吊运，重叠时在交叠线段端点核对安全间距，前后接续时核对速度允许的可达性。固定每条带载任务在原始工时内的直线纵向轮廓，固定所有轨道端点、初始位置和已知故障车位置。硬轨道证书采用速度上限，即纵向各段可用不同恒定速度，不是统一以 60 m/min 全速运动，也未引入加速、制动或档位。平移后取单调位置的前后速度锥，给空闲车补轨迹。对所有全局事件结点线性插值，任两个相邻车的间距和轨道范围全程成立。对已固定的速度、有序性和示意几何有效。
 
-初始车位为从西向东 0、60、120、180、240 m，轨道边限 −20/275 m，5 m 安全间距，60 m/min 共同速度上限。归档的坐标与蒋的示意翻渣、热修位置不同，此处沿用归档坐标和其工时以公平比较，两组假设不得混用。车号次序按蒋 V3 的修订。台车接包与热修跨区的真实设备映射、铸机双臂与缓冲容量、钢温条件、几何和加速度须另校核；本轮生产先后与设备占用按归档模型。轨道见证的运行距离是构造轨迹产生的，不是第二目标最小运行距离；现有队友目标的次目标为完工时刻。整点尺度的时间边界是模型时刻，不能与原始日志精确时间混用。
+初始车位为从西向东 0、60、120、180、240 m，轨道边限 −20/275 m，5 m 安全间距，60 m/min 共同速度上限。归档的坐标与蒋的示意翻渣、热修位置不同，此处沿用归档坐标和其工时以公平比较。车号次序按蒋 V3 的修订。台车接包与热修跨区的真实设备映射、铸机双臂与缓冲容量、钢温条件、几何和加速度须另校核，本轮生产先后与设备占用按归档模型。现有队友目标的次目标为完工时刻。整分钟的时间边界是模型时刻，不能与原始日志精确时间混用。
+
+补做纵向总运行距离的独立 LP 验算。保持选定作业时刻、分派、所有带载轮廓与间距约束不动，把绝对位移线性化并求最小总位移。20 炉和 30 炉的构造轨迹分别已达到条件最优 11,889 m 和 16,906 m，对应按 60 m/min 上限换算的 198.15 min 和 281.77 min。该距离下界限制在各自固定排程，实际运行时长还依赖档位、加/减速度及每段运动。结果 `motion_20/minimum_motion.json`、`motion_30/minimum_motion.json`。
 
 ## 复算
 
@@ -53,8 +55,11 @@ $code = 'B题推进/04_code'
 & $py -X utf8 "$code/rail.py" repair --reference-repair "$code/repaired_5_exact" --delay 8 --exhaustive --hard-deadlines --allow-cast-gaps --time-limit 45 --iteration-limit 45 --workers 2 --out "$code/replay/release_8"
 & $py -X utf8 "$code/rail.py" repair --reference-repair "$code/repaired_5_exact" --outage-crane 3 --outage-duration 8 --decision-time 127 --exhaustive --hard-deadlines --allow-cast-gaps --time-limit 45 --iteration-limit 45 --workers 2 --out "$code/replay/outage_3_8"
 & $py -X utf8 "$code/verify_witness.py"
+& $py -X utf8 "$code/minimize_motion.py" --schedule "$code/repaired_20" --out "$code/replay/motion_20"
 & $py -X utf8 "$code/figure_rail.py" --repair "$code/repaired_20"
 & $py -X utf8 "$code/figure_recovery.py"
 ```
 
-图件 `figures/rail_witness_20heats.{pdf,svg,png}`、`figures/rolling_recovery_shock8.{pdf,svg,png}`。证据均采用相应目录的 `repair_summary.json`、`schedule_crane.csv`、`schedule_facility.csv` 与 `trajectory_knots.csv`。`verify_witness.py` 直接检查已发布结点的速度、间距、边界、载运轮廓、冻结前缀和停机位置，输出 `verification.json`。
+图件 `figures/rail_witness_20heats.{pdf,svg,png}`、`figures/rolling_recovery_shock8.{pdf,svg,png}`。证据均采用相应目录的 `repair_summary.json`、`schedule_crane.csv`、`schedule_facility.csv` 与 `trajectory_knots.csv`。`verify_witness.py` 直接检查已发布结点的速度、间距、边界、载运轮廓、冻结前缀和停机位置，输出 `verification.json`。事故试验的归档 `tail_shift_*.csv` 以数值 `start_min` 和 `end_min` 为准，早期版本的 `*_clock` 列仍是名义计划显示值。图和表从数值分钟产生，重跑脚本会同步派生的显示列。
+
+后续规模试验 `repaired_35_hint` 用 30 炉见证作暖启动，首个 35 炉可行解通过轨道检验并保留 28/28 个零间隙交接，但 9 个软窗口任务合计超时 818 分钟。它只说明允许这些迟到时的轨道可行性，30 炉仍是目前通过全部已纳入时间窗的最大案例。

@@ -210,6 +210,30 @@ def archival_checks():
             'failure_relaxed_wait_changes': failure_means}
 
 
+def verify_fixed_rail_margin(case, gap, speed):
+    report = load(case / 'repair_summary.json')
+    settings = report['assumptions']
+    stations = {station: Fraction(x) for station,x in settings['station_coordinates_m'].items()}
+    west,east = map(Fraction,settings['rail_bounds_m'])
+    event_times = {0}
+    profiles = []
+    for row in csv_rows(case / 'schedule_crane.csv'):
+        rank = ORDER.index(int(row['crane']))
+        start,end = timeline(row)
+        x0,x1 = stations[row['origin']], stations[row['destination']]
+        if abs(x0-x1) > speed*(end-start):
+            return False
+        event_times.update((start,end))
+        profiles.append((rank,start,end,x0,x1))
+    anchors = [(rank,0,Fraction(settings['initial_positions_m'][str(k)])-rank*gap)
+               for rank,k in enumerate(ORDER)]
+    for rank,start,end,x0,x1 in profiles:
+        anchors.extend((rank,t,x0+(x1-x0)*Fraction(t-start,end-start)-rank*gap)
+                       for t in event_times if start <= t <= end)
+    return (all(west <= x <= east-4*gap for _,_,x in anchors) and
+            all(x-y <= speed*abs(t-s) for k,t,x in anchors for l,s,y in anchors if k <= l))
+
+
 def main():
     code = ROOT / '04_code'
     directly_verified = {p.name: verify_trajectory(p) for p in sorted(code.iterdir())
@@ -220,7 +244,10 @@ def main():
     disruptions = {p.name: verify_disruption(p) for p in sorted(code.iterdir())
                    if p.is_dir() and p.name.startswith(('outage_', 'shock_'))
                    and (p / 'trajectory_knots.csv').is_file()}
-    report = {'archived': archival_checks(), 'directly_verified': directly_verified,
+    margin = {f'{gap}m_{speed}m_min': verify_fixed_rail_margin(code/'repaired_20',gap,speed)
+              for gap,speed in ((5,50),(5,55),(5,60),(6,60))}
+    assert margin == {'5m_50m_min':False,'5m_55m_min':True,'5m_60m_min':True,'6m_60m_min':False}
+    report = {'archived': archival_checks(), 'directly_verified': directly_verified, 'fixed_schedule_20_heat_margin':margin,
               'local_relaxations': relaxed, 'disruption_checks': disruptions}
     (HERE / 'independent_checks.json').write_text(json.dumps(report, indent=2), encoding='utf-8')
     print(json.dumps(report, indent=2))

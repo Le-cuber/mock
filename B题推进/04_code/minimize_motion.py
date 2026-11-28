@@ -44,8 +44,9 @@ def solve(schedule, out):
         for t in times[index[t0]:index[t1]+1]:
             model.Add(x[k,t] == p0+(p1-p0)*(t-t0)/(t1-t0))
     model.Minimize(model.Sum(lengths.values()))
-    assert model.Solve()==pywraplp.Solver.OPTIMAL, 'No path optimizer solution'
-    assert model.VerifySolution(1e-7,True)
+    status = model.Solve()
+    if status != pywraplp.Solver.OPTIMAL or not model.VerifySolution(1e-7,True):
+        raise RuntimeError('Unable to verify an optimal longitudinal motion path')
     optimized = {k:[x[k,t].solution_value() for t in times] for k in order}
     original_movement, optimized_movement = {}, {}
     for k in order:

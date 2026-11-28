@@ -79,7 +79,7 @@ def verify(folder, nominal=None):
 
 if __name__ == '__main__':
     verdict = {}
-    folders = sorted(p for p in HERE.iterdir() if (p/'trajectory_knots.csv').is_file())
+    folders = sorted(p for p in HERE.iterdir() if (p/'trajectory_knots.csv').is_file() and (p/'repair_summary.json').is_file())
     for folder in folders:
         reference = HERE/'repaired_5_exact' if folder.name.startswith(('shock_','outage_')) else None
         verdict[folder.name] = verify(folder, reference)

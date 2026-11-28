@@ -47,6 +47,14 @@
     "maximum_speed_m_per_min": 60.0,
     "frozen_prefix_checked": false
   },
+  "repaired_35_hint": {
+    "status": "PASS",
+    "transfer_profiles": 183,
+    "knots": 319,
+    "minimum_gap_m": 5.0,
+    "maximum_speed_m_per_min": 60.0,
+    "frozen_prefix_checked": false
+  },
   "repaired_5_exact": {
     "status": "PASS",
     "transfer_profiles": 26,

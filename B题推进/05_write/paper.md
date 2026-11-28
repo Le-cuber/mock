@@ -57,7 +57,7 @@ Steel moves from one of three converters through LF and/or RH refining to one of
 
 **Figure 2.** Material flow and fixed lineup of cranes. The track strip encodes order and crane ratings. Spacing in the strip is schematic.
 
-The supplied archives contain 1,321 plan rows, including 55 placeholders, and 1,355 integrated process records over approximately 17.5 days [1, 6]. We preserve the manufacturing order identifier and use heat IDs only for records that can be linked unambiguously. The comparisons use a 75-heat benchmark starting on 11 October 2026, 67 observed casting records and their 66-heat intersection. The 12-heat optimization holds the included heat routes, station assignments and operation durations fixed.
+The supplied archives contain 1,321 plan rows, including 55 placeholders, and 1,355 integrated process records over approximately 17.5 days [1, 6]. We preserve the manufacturing order identifier and use heat IDs only for records that can be linked unambiguously. The comparisons use a 75-heat benchmark starting on 11 October 2026, 67 observed casting records and their 66-heat intersection. The smaller optimization instances hold the included heat routes, station assignments and operation durations fixed.
 
 Heat 26BD6651 illustrates how the event data drive the model. On 12 October, tapping ended at 05:10:08 and the ladle was lifted at 05:25:35. It moved from converter B through LF1 and RH1, reached CC3 at 07:47:49 and began casting at 08:08:51. Approximately 6 min of transfer can occur alongside much longer processing or queueing intervals. The gap from an operation's finish to the next pickup and the gap from drop to downstream start are recorded as distinct waits.
 
@@ -90,7 +90,7 @@ The inequality follows from ordering and the bound on motion over the time diffe
 
 ## 3.3 Solving and checking
 
-The inherited CP-SAT build supplies intervals, precedences, assignment choices and a warm start [6]. We forbid relative start offsets that make the assigned profiles incompatible and enforce exact casting handoffs. An independent result pass reconstructs every crane, including parking and deadheads, and verifies production constraints and trajectory separation. For this numerical test a lift follows a constant slope over its benchmark occupation interval, with slope magnitude at most 60 m/min. This is the fixed-profile speed-limit variant of the deterministic scenario. One rated travel speed with explicit stops can be represented on a compatible space–time grid once the pickup and set-down times and route geometry are measured.
+The inherited CP-SAT build supplies intervals, precedences, assignment choices and a warm start [6]. We forbid incompatible relative start offsets, enforce exact casting handoffs and independently reconstruct all five trajectories. In the fixed-profile variant, each lift follows a straight line over its benchmark occupation interval under a 60 m/min speed bound. As a separate check, a 12-heat trajectory on a one-second grid preserves the scheduled stations and times for 63 lifts, maintains 5 m clearance, and moves at 1 m/s between stops across 28,141 sampled times. Within-task stops and instantaneous switching are allowed in this grid variant.
 
 ===
 # 4. Scenario 1 · Deterministic results
@@ -107,7 +107,7 @@ Observed and modeled starts are late for 55 and 13 of the common heats, respecti
 
 ## 4.2 Direct evidence of incompatibility
 
-We extracted 784 pickup and drop anchors from the archive. Seven disjoint pairs place two different cranes at the same named station in the same minute. At 06:26, for example, crane 3 drops an empty ladle at the single modeled slag point while crane 4 picks one up there. Under this point-coordinate representation a positive gap is impossible. At least one job in each pair must change. The 04:20 pair at CC1 is subject to the same one-point assumption; two physical receiving arms would require separate geometry before their effect could be checked.
+We extracted 784 pickup and drop anchors from the archive. Seven disjoint pairs place two different cranes at the same named station in the same minute. At 06:26, for example, crane 3 drops an empty ladle at the single modeled slag point while crane 4 picks one up there. A positive gap is impossible at one point. The 04:20 pair at CC1 requires separate geometry if two physical arms can be accessed independently. Using the schematic positions and 60 m/min limit, an anchor-only audit finds 236 incompatible pairs, including a matching of 111 disjoint pairs. Each pair requires a change to at least one job under these assumptions.
 
 ===
 # 5. Scenario 1 · Continuous rail schedules
@@ -123,11 +123,20 @@ We solved the same 20-heat instance with and without rail cuts, holding its 103 
 | Modeled incompatible trajectory pairs | 74 | 0 |
 | Verified minimum adjacent clearance | — | 5 m |
 
+Release-to-pickup time rises by 275 min, with a 1 min increase in final completion. The matched relaxation has both the same continuity requirement and the same transfer windows. This isolates the effect of adding the adopted rail constraints on the included timetable, while holding the routes and durations fixed.
+
+An earlier matched experiment on 12 heats adds 193 min of release-to-pickup time and 4 min to final completion. Its 37 incompatible profile pairs fall to zero. The solver reached its objective bound at 12 and 20 heats. A 30-heat feasible schedule meets all 156 transfer windows and all 24 included campaign handoffs. A limited 75-heat search ended with unknown status.
+
+For the fixed 20-heat timetable, separate trajectory optimization gives a minimum total longitudinal travel of 11,889 m under the same speed and position constraints. This is equivalent to 198.15 crane-minutes at the speed bound. The sum across cranes and the last-job completion time measure different aspects of the schedule.
+
+===
+# Scenario 1 continued · Trajectory check
+
 @trajectory
 
-**Figure 4.** Time–position check for the 20-heat window. Both 150 t cranes enter the gap check even when they do not lift. The lower panel checks the minimum distance across neighboring cranes.
+**Figure 4.** Time–position check for the 20-heat window. The first panel reconstructs the simultaneous 04:20 handoff conflict in the archived day. The next two panels show the separate 20-heat optimization and its nearest-neighbor clearance under the adopted geometry. Both 150 t cranes enter the gap check even when they do not lift.
 
-The solver reached its objective bound at 12 and 20 heats. A 30-heat feasible schedule meets all 156 transfer windows and all 24 included campaign handoffs. A limited 75-heat search ended with unknown status.
+The gap trace reaches the 5 m boundary repeatedly, which makes clearance a binding constraint even when some cranes do not lift. Comparing individual crane timelines or counting resource overlaps would miss this dependence. With unmeasured track geometry, the trajectory is a certificate for the model inputs and a guide to the coordinates that matter most for recalibration.
 
 ===
 # 6. Scenario 2 · Motion and uncertain times
@@ -147,7 +156,7 @@ The 60 m/min setting needs 625.0 min of movement, compared with 484.3 min withou
 The archived team experiment draws stage-specific duration multipliers from a mean-one lognormal before clipping. Median absolute deviations from process histories inform the dispersion. Thirty draws on the 30-heat case yield a median W of 2,745 and a 90th percentile of 11,236.2, with 22 zero-tardiness draws. Each sample is solved after all durations are disclosed, and the travel-time and stochastic tests are separate. A policy assessment should sample realized durations while revealing completions only at their event times, then replan using the observed state [6].
 
 ===
-# Scenario 2 continued · Synchronization replay
+# Scenario 2 continued · Fixed dispatch
 
 On the 12-heat nominal schedule, we hold crane and machine assignments, resource order and nominal start floors fixed. A job starts once the start floor and the latest observed predecessor completion, including directional deadhead time where needed, permit. We impose rest-to-rest travel floors at gear 60 m/min and use 256 independent draws of the team's lognormal duration multipliers, clipped to [0.55, 2], with sample seed 20261128. The fixed dispatch rule receives no advance information about future durations.
 
@@ -156,6 +165,14 @@ On the 12-heat nominal schedule, we hold crane and machine assignments, resource
 **Figure 6.** Synchronization versus broad delivery deadlines under the fixed dispatch rule. The 12-heat input passed the deterministic rail check. Retimed paths measure timing risk before any new clearance certification.
 
 At nominal durations the motion replay preserves all eight handoffs. With variable durations, it preserves every handoff on only two draws, though 228 of 256 meet all broad caster-delivery deadlines. The median draw interrupts four handoffs for a total of 26 min. Total gap minutes reach 50 at the 90th percentile. The rates depend on the independent duration assumptions and the fixed rule. They show why a rolling dispatch needs to protect each handoff rather than monitor deadline slack alone.
+
+## 6.3 Holding the first heat
+
+Evaluate a planned hold before the first heat of each included multi-heat segment. The same 256 fresh duration draws apply to each hold setting. Raising the hold from 0 to 10 min reduces the median total interruption from 23.5 to 11 min, while the number of draws meeting all delivery windows falls from 224 to 219.
+
+@buffer
+
+**Figure 7.** Added slack protects some casting handoffs at the cost of more delivery-window misses. The fixed-order replay does not check clearance or the thermal cost of holding a hot ladle.
 
 ===
 # 7. Scenario 3 · Repair after disruption
@@ -168,7 +185,7 @@ Replan the jobs that can change within a moving window and preserve the confirme
 
 @disrupt
 
-**Figure 7.** Mean additional pickup wait over paired solved historical cases, compared on identical disruptions within each category. The archived policies omit continuous trajectory certification. The window method has one unsolved tapping-delay case, omitted from the paired averages.
+**Figure 8.** Mean additional pickup wait over paired solved historical cases, compared on identical disruptions within each category. The archived policies omit continuous trajectory certification. The window method has one unsolved tapping-delay case, omitted from the paired averages.
 
 In 12 archived crane outage cases, mean additional wait is 1,725.4 min under right-shifting, 21.5 min with a three-hour repair window and 33.8 min after re-optimization. For three refining overruns, re-optimization instead gives the lowest average added wait (29.7 min). In the archive, right-shifting omits facility constraints during crane dispatch, unpinned work can move before detection, and crane unavailability does not enforce a stationary obstacle. The archived rankings compare these simplified implementations.
 
@@ -185,7 +202,7 @@ Start from the certified five-heat instance. At minute 127, heat 26BD6619's firs
 
 @shock
 
-**Figure 8.** Casting and trajectory comparison under the same 8 min release shock. Both responses respect the five-crane spacing under the schematic geometry.
+**Figure 9.** Casting comparison under the same 8 min release shock. Both responses respect the five-crane spacing under the schematic geometry.
 
 For the 8 min release delay, repair cuts release-to-pickup time from 242 to 129 min and final completion from minute 299 to 294. Both responses meet all 26 benchmark transfer windows. An 18 min crane-3 outage trades fewer total gap minutes for two interrupted handoffs instead of one. An operator who prioritizes the number of breaks needs an objective that counts them as well as their duration.
 
@@ -209,17 +226,17 @@ For the deterministic schedule, release from a validated production sequence and
 
 **[1]** University of Electronic Science and Technology of China. *2027 Mathematical Modeling Competition, Problem B*: ladle circulation and production scheduling, official statement and workbook attachments. Local contest archive.
 
-**[2]** Pang et al. (2019). Steelmaking and continuous casting crane scheduling with equipment production plans and crane interference. DOI 10.13976/j.cnki.xk.2019.8502.
+**[2]** Pang, X., Liu, W., Li, H., Ma, Y., Cheng, Y., and Chen, Y. (2019). Crane scheduling method in steelmaking-continuous casting process. *Information and Control*, 48(6), 745–753, 760. DOI 10.13976/j.cnki.xk.2019.8502.
 
-**[3]** Zhang et al. (2025). Crane scheduling in steelmaking and continuous casting with spatiotemporal constraints. DOI 10.3969/j.issn.1000-7059.2025.01.002.
+**[3]** Zhang, Q., Xu, A., Feng, K., and Wang, Y. (2025). Modeling and solving of crane scheduling in steelmaking-continuous casting section under spatio-temporal constraints. *Metallurgical Industry Automation*, 49(1), 11–20. DOI 10.3969/j.issn.1000-7059.2025.01.002.
 
 **[4]** Bean, J. C., Birge, J. R., Mittenthal, J., and Noon, C. E. (1991). Matchup scheduling with multiple resources, release dates and disruptions. *Operations Research*, 39(3), 470–483. DOI 10.1287/opre.39.3.470.
 
-**[5]** Zheng et al. (2017). Dynamic scheduling of steelmaking and continuous casting with a rolling-horizon approach. ScienceDirect article S1006706X17300894.
+**[5]** Zheng, Z., Long, J., and Gao, X. (2017). Production scheduling problems of steelmaking-continuous casting process in dynamic production environment. *Journal of Iron and Steel Research International*, 24(6), 586–594. DOI 10.1016/S1006-706X(17)30089-4.
 
 **[6]** Team H095. B project archive, including the historical solver, empirical comparisons, process fit and trajectory diagnostics, archived duration and outage experiment outputs, the combined team model and earlier English paper. Snapshot dated 28 November 2026.
 
-The earlier team materials supplied the five-crane and caster layout interpretation, the CP-SAT task pipeline, initial calibration, full-day benchmark and experimental design. Jiang Zhengyang's V3 note reconciled axle order, casting arms and timing definitions. The cjl work supplied scheduling code and data comparisons. The tm review identified assumptions requiring verification. This revision reconciles numeric cohorts, derives the rail certificate, and applies the new audit and repair to the saved input. Source files, exact settings and machine-readable outputs remain with the reproducible project.
+The earlier team materials supplied the five-crane and caster layout interpretation, the CP-SAT task pipeline, initial calibration, full-day benchmark and experimental design. Jiang Zhengyang's V3 note reconciled rail order, casting arms and timing definitions. The cjl work supplied scheduling code and data comparisons. The tm review identified assumptions requiring verification. This revision reconciles numeric cohorts, derives the rail certificate, and applies the new audit and repair to the saved input. Source files, exact settings and machine-readable outputs remain with the reproducible project.
 
 ## AI use statement
 
