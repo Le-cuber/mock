@@ -1,0 +1,73 @@
+﻿kind,params,t0,strategy,solved,seconds,wait,tard,early,late_heats,makespan,base_wait,base_tard,base_late,status,d_wait,d_tard,d_late
+crane_fail,"{""crane"": 3, ""tau"": 15, ""blocked"": [3, 327, 342], ""window"": 180}",327,S1 right-shift,True,0.0,1000,0,522,0,932,905,0,0,,95,0,0
+crane_fail,"{""crane"": 3, ""tau"": 15, ""blocked"": [3, 327, 342], ""window"": 180}",327,S2 match-up,True,1.2,912,0,543,0,766,905,0,0,OPTIMAL,7,0,0
+crane_fail,"{""crane"": 3, ""tau"": 15, ""blocked"": [3, 327, 342], ""window"": 180}",327,S3 re-optimise,True,11.4,921,0,534,0,766,905,0,0,OPTIMAL,16,0,0
+crane_fail,"{""crane"": 3, ""tau"": 15, ""blocked"": [3, 387, 402], ""window"": 180}",387,S1 right-shift,True,0.0,1000,0,412,0,932,842,0,0,,158,0,0
+crane_fail,"{""crane"": 3, ""tau"": 15, ""blocked"": [3, 387, 402], ""window"": 180}",387,S2 match-up,True,0.7,864,0,417,0,766,842,0,0,OPTIMAL,22,0,0
+crane_fail,"{""crane"": 3, ""tau"": 15, ""blocked"": [3, 387, 402], ""window"": 180}",387,S3 re-optimise,True,4.3,877,0,404,0,766,842,0,0,OPTIMAL,35,0,0
+crane_fail,"{""crane"": 3, ""tau"": 15, ""blocked"": [3, 447, 462], ""window"": 180}",447,S1 right-shift,True,0.0,792,0,271,0,932,731,0,0,,61,0,0
+crane_fail,"{""crane"": 3, ""tau"": 15, ""blocked"": [3, 447, 462], ""window"": 180}",447,S2 match-up,True,0.4,739,0,277,0,766,731,0,0,OPTIMAL,8,0,0
+crane_fail,"{""crane"": 3, ""tau"": 15, ""blocked"": [3, 447, 462], ""window"": 180}",447,S3 re-optimise,True,1.1,746,0,270,0,766,731,0,0,OPTIMAL,15,0,0
+crane_fail,"{""crane"": 3, ""tau"": 30, ""blocked"": [3, 327, 357], ""window"": 180}",327,S1 right-shift,True,0.0,1234,0,504,0,932,905,0,0,,329,0,0
+crane_fail,"{""crane"": 3, ""tau"": 30, ""blocked"": [3, 327, 357], ""window"": 180}",327,S2 match-up,True,0.6,918,0,541,0,766,905,0,0,OPTIMAL,13,0,0
+crane_fail,"{""crane"": 3, ""tau"": 30, ""blocked"": [3, 327, 357], ""window"": 180}",327,S3 re-optimise,True,21.0,914,0,545,0,766,905,0,0,OPTIMAL,9,0,0
+crane_fail,"{""crane"": 3, ""tau"": 30, ""blocked"": [3, 387, 417], ""window"": 180}",387,S1 right-shift,True,0.0,1234,0,395,0,932,842,0,0,,392,0,0
+crane_fail,"{""crane"": 3, ""tau"": 30, ""blocked"": [3, 387, 417], ""window"": 180}",387,S2 match-up,True,0.6,883,0,403,0,766,842,0,0,OPTIMAL,41,0,0
+crane_fail,"{""crane"": 3, ""tau"": 30, ""blocked"": [3, 387, 417], ""window"": 180}",387,S3 re-optimise,True,8.6,881,0,405,0,766,842,0,0,OPTIMAL,39,0,0
+crane_fail,"{""crane"": 3, ""tau"": 30, ""blocked"": [3, 447, 477], ""window"": 180}",447,S1 right-shift,True,0.0,946,0,247,0,932,731,0,0,,215,0,0
+crane_fail,"{""crane"": 3, ""tau"": 30, ""blocked"": [3, 447, 477], ""window"": 180}",447,S2 match-up,True,0.5,748,0,268,0,766,731,0,0,OPTIMAL,17,0,0
+crane_fail,"{""crane"": 3, ""tau"": 30, ""blocked"": [3, 447, 477], ""window"": 180}",447,S3 re-optimise,True,1.5,755,0,261,0,766,731,0,0,OPTIMAL,24,0,0
+crane_fail,"{""crane"": 3, ""tau"": 60, ""blocked"": [3, 327, 387], ""window"": 180}",327,S1 right-shift,True,0.0,2203,75,387,5,932,905,0,0,,1298,75,5
+crane_fail,"{""crane"": 3, ""tau"": 60, ""blocked"": [3, 327, 387], ""window"": 180}",327,S2 match-up,True,1.3,920,0,543,0,766,905,0,0,OPTIMAL,15,0,0
+crane_fail,"{""crane"": 3, ""tau"": 60, ""blocked"": [3, 327, 387], ""window"": 180}",327,S3 re-optimise,True,15.3,940,0,523,0,766,905,0,0,OPTIMAL,35,0,0
+crane_fail,"{""crane"": 3, ""tau"": 60, ""blocked"": [3, 387, 447], ""window"": 180}",387,S1 right-shift,True,0.0,2162,80,317,5,932,842,0,0,,1320,80,5
+crane_fail,"{""crane"": 3, ""tau"": 60, ""blocked"": [3, 387, 447], ""window"": 180}",387,S2 match-up,True,1.0,879,0,419,0,766,842,0,0,OPTIMAL,37,0,0
+crane_fail,"{""crane"": 3, ""tau"": 60, ""blocked"": [3, 387, 447], ""window"": 180}",387,S3 re-optimise,True,10.3,884,0,414,0,766,842,0,0,OPTIMAL,42,0,0
+crane_fail,"{""crane"": 3, ""tau"": 60, ""blocked"": [3, 447, 507], ""window"": 180}",447,S1 right-shift,True,0.0,1544,70,218,3,932,731,0,0,,813,70,3
+crane_fail,"{""crane"": 3, ""tau"": 60, ""blocked"": [3, 447, 507], ""window"": 180}",447,S2 match-up,True,0.7,763,0,268,0,766,731,0,0,OPTIMAL,32,0,0
+crane_fail,"{""crane"": 3, ""tau"": 60, ""blocked"": [3, 447, 507], ""window"": 180}",447,S3 re-optimise,True,3.1,780,0,251,0,766,731,0,0,OPTIMAL,49,0,0
+crane_fail,"{""crane"": 3, ""tau"": 120, ""blocked"": [3, 327, 447], ""window"": 180}",327,S1 right-shift,True,0.0,6369,1001,87,15,932,905,0,0,,5464,1001,15
+crane_fail,"{""crane"": 3, ""tau"": 120, ""blocked"": [3, 327, 447], ""window"": 180}",327,S2 match-up,True,1.8,942,0,546,0,766,905,0,0,OPTIMAL,37,0,0
+crane_fail,"{""crane"": 3, ""tau"": 120, ""blocked"": [3, 327, 447], ""window"": 180}",327,S3 re-optimise,True,7.4,951,0,538,0,766,905,0,0,OPTIMAL,46,0,0
+crane_fail,"{""crane"": 3, ""tau"": 120, ""blocked"": [3, 387, 507], ""window"": 180}",387,S1 right-shift,True,0.0,5602,797,97,9,932,842,0,0,,4760,797,9
+crane_fail,"{""crane"": 3, ""tau"": 120, ""blocked"": [3, 387, 507], ""window"": 180}",387,S2 match-up,True,5.0,918,0,401,0,766,842,0,0,OPTIMAL,76,0,0
+crane_fail,"{""crane"": 3, ""tau"": 120, ""blocked"": [3, 387, 507], ""window"": 180}",387,S3 re-optimise,True,12.4,914,0,405,0,766,842,0,0,OPTIMAL,72,0,0
+crane_fail,"{""crane"": 3, ""tau"": 120, ""blocked"": [3, 447, 567], ""window"": 180}",447,S1 right-shift,True,0.0,3647,527,61,6,932,731,0,0,,2916,527,6
+crane_fail,"{""crane"": 3, ""tau"": 120, ""blocked"": [3, 447, 567], ""window"": 180}",447,S2 match-up,True,1.2,783,0,254,0,766,731,0,0,OPTIMAL,52,0,0
+crane_fail,"{""crane"": 3, ""tau"": 120, ""blocked"": [3, 447, 567], ""window"": 180}",447,S3 re-optimise,True,3.5,778,0,259,0,766,731,0,0,OPTIMAL,47,0,0
+tap_delay,"{""heat"": ""4623017"", ""delta"": 10, ""window"": 180}",327,S1 right-shift,True,0.0,966,0,528,0,932,905,0,0,,61,0,0
+tap_delay,"{""heat"": ""4623017"", ""delta"": 10, ""window"": 180}",327,S2 match-up,True,0.3,919,0,545,0,766,905,0,0,OPTIMAL,14,0,0
+tap_delay,"{""heat"": ""4623017"", ""delta"": 10, ""window"": 180}",327,S3 re-optimise,True,11.0,925,0,539,0,766,905,0,0,OPTIMAL,20,0,0
+tap_delay,"{""heat"": ""4623017"", ""delta"": 10, ""window"": 180}",387,S1 right-shift,True,0.0,893,0,414,0,932,842,0,0,,51,0,0
+tap_delay,"{""heat"": ""4623017"", ""delta"": 10, ""window"": 180}",387,S2 match-up,True,0.3,852,0,431,0,766,842,0,0,OPTIMAL,10,0,0
+tap_delay,"{""heat"": ""4623017"", ""delta"": 10, ""window"": 180}",387,S3 re-optimise,True,3.4,853,0,430,0,766,842,0,0,OPTIMAL,11,0,0
+tap_delay,"{""heat"": ""4623017"", ""delta"": 10, ""window"": 180}",447,S1 right-shift,True,0.0,755,0,280,0,932,731,0,0,,24,0,0
+tap_delay,"{""heat"": ""4623017"", ""delta"": 10, ""window"": 180}",447,S2 match-up,True,0.2,742,0,273,0,766,731,0,0,OPTIMAL,11,0,0
+tap_delay,"{""heat"": ""4623017"", ""delta"": 10, ""window"": 180}",447,S3 re-optimise,True,0.4,731,0,284,0,766,731,0,0,OPTIMAL,0,0,0
+tap_delay,"{""heat"": ""4623017"", ""delta"": 20, ""window"": 180}",327,S1 right-shift,True,0.0,1015,0,524,0,932,905,0,0,,110,0,0
+tap_delay,"{""heat"": ""4623017"", ""delta"": 20, ""window"": 180}",327,S2 match-up,True,0.9,949,0,542,0,766,905,0,0,OPTIMAL,44,0,0
+tap_delay,"{""heat"": ""4623017"", ""delta"": 20, ""window"": 180}",327,S3 re-optimise,True,6.2,955,0,536,0,766,905,0,0,OPTIMAL,50,0,0
+tap_delay,"{""heat"": ""4623017"", ""delta"": 20, ""window"": 180}",387,S1 right-shift,True,0.0,942,0,410,0,932,842,0,0,,100,0,0
+tap_delay,"{""heat"": ""4623017"", ""delta"": 20, ""window"": 180}",387,S2 match-up,True,0.4,896,0,414,0,766,842,0,0,OPTIMAL,54,0,0
+tap_delay,"{""heat"": ""4623017"", ""delta"": 20, ""window"": 180}",387,S3 re-optimise,True,5.7,891,0,419,0,766,842,0,0,OPTIMAL,49,0,0
+tap_delay,"{""heat"": ""4623017"", ""delta"": 20, ""window"": 180}",447,S1 right-shift,True,0.0,785,0,279,0,932,731,0,0,,54,0,0
+tap_delay,"{""heat"": ""4623017"", ""delta"": 20, ""window"": 180}",447,S2 match-up,True,0.2,754,0,275,0,766,731,0,0,OPTIMAL,23,0,0
+tap_delay,"{""heat"": ""4623017"", ""delta"": 20, ""window"": 180}",447,S3 re-optimise,True,0.8,762,0,267,0,766,731,0,0,OPTIMAL,31,0,0
+tap_delay,"{""heat"": ""4623017"", ""delta"": 30, ""window"": 180}",327,S1 right-shift,True,0.0,1156,2,502,1,932,905,0,0,,251,2,1
+tap_delay,"{""heat"": ""4623017"", ""delta"": 30, ""window"": 180}",327,S2 match-up,True,0.4,987,2,532,1,766,905,0,0,OPTIMAL,82,2,1
+tap_delay,"{""heat"": ""4623017"", ""delta"": 30, ""window"": 180}",327,S3 re-optimise,True,7.8,1021,2,498,1,766,905,0,0,OPTIMAL,116,2,1
+tap_delay,"{""heat"": ""4623017"", ""delta"": 30, ""window"": 180}",387,S1 right-shift,True,0.0,1083,2,388,1,932,842,0,0,,241,2,1
+tap_delay,"{""heat"": ""4623017"", ""delta"": 30, ""window"": 180}",387,S2 match-up,True,0.3,931,2,407,1,766,842,0,0,OPTIMAL,89,2,1
+tap_delay,"{""heat"": ""4623017"", ""delta"": 30, ""window"": 180}",387,S3 re-optimise,True,3.2,931,2,407,1,766,842,0,0,OPTIMAL,89,2,1
+tap_delay,"{""heat"": ""4623017"", ""delta"": 30, ""window"": 180}",447,S1 right-shift,True,0.0,896,0,266,0,932,731,0,0,,165,0,0
+tap_delay,"{""heat"": ""4623017"", ""delta"": 30, ""window"": 180}",447,S2 match-up,True,0.3,763,0,286,0,766,731,0,0,OPTIMAL,32,0,0
+tap_delay,"{""heat"": ""4623017"", ""delta"": 30, ""window"": 180}",447,S3 re-optimise,True,0.7,784,0,265,0,766,731,0,0,OPTIMAL,53,0,0
+process_overrun,"{""heat"": ""4623017"", ""delta"": 10, ""window"": 180}",387,S1 right-shift,True,0.0,883,0,414,0,932,842,0,0,,41,0,0
+process_overrun,"{""heat"": ""4623017"", ""delta"": 10, ""window"": 180}",387,S2 match-up,True,0.5,849,0,424,0,766,842,0,0,OPTIMAL,7,0,0
+process_overrun,"{""heat"": ""4623017"", ""delta"": 10, ""window"": 180}",387,S3 re-optimise,True,3.7,863,0,410,0,766,842,0,0,OPTIMAL,21,0,0
+process_overrun,"{""heat"": ""4623017"", ""delta"": 20, ""window"": 180}",387,S1 right-shift,True,0.0,883,0,414,0,932,842,0,0,,41,0,0
+process_overrun,"{""heat"": ""4623017"", ""delta"": 20, ""window"": 180}",387,S2 match-up,True,0.4,868,0,423,0,766,842,0,0,OPTIMAL,26,0,0
+process_overrun,"{""heat"": ""4623017"", ""delta"": 20, ""window"": 180}",387,S3 re-optimise,True,4.8,875,0,416,0,766,842,0,0,OPTIMAL,33,0,0
+process_overrun,"{""heat"": ""4623017"", ""delta"": 30, ""window"": 180}",387,S1 right-shift,True,0.0,883,0,414,0,932,842,0,0,,41,0,0
+process_overrun,"{""heat"": ""4623017"", ""delta"": 30, ""window"": 180}",387,S2 match-up,True,0.4,898,3,416,1,766,842,0,0,OPTIMAL,56,3,1
+process_overrun,"{""heat"": ""4623017"", ""delta"": 30, ""window"": 180}",387,S3 re-optimise,True,4.1,908,3,406,1,766,842,0,0,OPTIMAL,66,3,1

@@ -1,0 +1,109 @@
+{
+  "date": "2026-10-11",
+  "source": "工序时间信息.xlsx 实测运行记录",
+  "baseline_heats_matched": 67,
+  "baseline_jobs_matched": 346,
+  "missing_segments": {
+    "SLAG2REP": 1
+  },
+  "duplicate_heats": [
+    "26AD6921",
+    "26AD6918",
+    "26AD6904",
+    "26AD6898"
+  ],
+  "A_contaminated": {
+    "W_wait_min": 20854,
+    "per_heat": 311.3,
+    "note": "含实际工序超时，仅作参考"
+  },
+  "B_pure_wait": {
+    "W_wait_min": 5013,
+    "per_heat": 74.8,
+    "jobs": 236,
+    "wait_per_job": 21.24,
+    "note": "主口径：纯等吊运，与模型 W_wait 同义"
+  },
+  "early": {
+    "W_early_min": 521,
+    "per_heat": 7.8,
+    "jobs": 36
+  },
+  "cast_delay": {
+    "n": 67,
+    "late": 56,
+    "total_min": 1018,
+    "median_min": 10.0,
+    "mean_min": 14.6
+  },
+  "per_segment_B": {
+    "BOF2LF": {
+      "n": 48,
+      "mean": 16.8,
+      "median": 15.0,
+      "total": 806
+    },
+    "BOF2RH": {
+      "n": 15,
+      "mean": 19.8,
+      "median": 20.0,
+      "total": 297
+    },
+    "CC2SLAG": {
+      "n": 58,
+      "mean": 18.8,
+      "median": 16.5,
+      "total": 1091
+    },
+    "LF2CC": {
+      "n": 34,
+      "mean": 18.2,
+      "median": 16.0,
+      "total": 618
+    },
+    "LF2RH": {
+      "n": 10,
+      "mean": 15.6,
+      "median": 15.0,
+      "total": 156
+    },
+    "RH2CC": {
+      "n": 23,
+      "mean": 17.8,
+      "median": 17.0,
+      "total": 410
+    },
+    "SLAG2REP": {
+      "n": 48,
+      "mean": 34.1,
+      "median": 15.0,
+      "total": 1635
+    }
+  },
+  "inversion": {
+    "jobs": 24,
+    "heats": 10,
+    "by_segment": {
+      "BOF2LF": 2,
+      "BOF2RH": 2,
+      "CC2SLAG": 9,
+      "LF2CC": 4,
+      "LF2RH": 2,
+      "RH2CC": 5
+    },
+    "note": "实测吊起早于上道工序结束+行程，物理不可能，属记录质量问题"
+  },
+  "optimized": {
+    "src": "2026-10-11_cjl_v2",
+    "heats": 75,
+    "crane_jobs": 392,
+    "W_wait": 4682,
+    "W_early": 2002,
+    "W_tard": 325,
+    "late_jobs": 21,
+    "wait_per_heat": 62.4,
+    "wait_per_job": 11.94,
+    "early_per_heat": 26.7,
+    "tard_per_heat": 4.3
+  }
+}

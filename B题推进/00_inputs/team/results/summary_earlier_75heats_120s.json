@@ -1,0 +1,228 @@
+{
+  "script": "code_01_cjl_v2.py",
+  "date": "2026-10-11",
+  "selected_heats": 75,
+  "crane_jobs": 392,
+  "facility_jobs": 317,
+  "skipped_rows": [],
+  "default_station_fallbacks": 7,
+  "continuous_cast": {
+    "adjacent_pairs": 62,
+    "violating_pairs": 7,
+    "eta_min": -1.5,
+    "gap_median": 0.0
+  },
+  "primary_key": "制造命令号",
+  "proc_index_meta": {
+    "rows": 1355,
+    "distinct_heats": 1277,
+    "dup_dropped": 72
+  },
+  "overrides": {
+    "set": {},
+    "seg": {},
+    "dropped_cranes": []
+  },
+  "solver_status": "FEASIBLE",
+  "solver_seconds": 120.1,
+  "W_star": 331685,
+  "objective_parts": {
+    "W_wait_min": 4682,
+    "W_tardiness_min": 325,
+    "W_early_min": 2002,
+    "late_jobs": 21
+  },
+  "l5_validation": "PASS",
+  "validation_errors": [],
+  "l5_warnings": [
+    "越窗任务共 21 条（软约束，已计入目标惩罚）",
+    "越窗(软约束) 4623294_03_LF2RH: 应≤749 实际767",
+    "越窗(软约束) 4623294_05_RH2CC: 应≤794 实际812",
+    "越窗(软约束) 4623396_03_LF2CC: 应≤799 实际804",
+    "越窗(软约束) 4623315_03_LF2CC: 应≤1387 实际1398",
+    "越窗(软约束) 4623327_03_LF2CC: 应≤1422 实际1435",
+    "越窗(软约束) 4623321_03_RH2CC: 应≤1430 实际1445",
+    "越窗(软约束) 4623010_11_REP2BOF: 应≤1560 实际1595",
+    "越窗(软约束) 4623011_03_LF2RH: 应≤1429 实际1432",
+    "越窗(软约束) 4623011_05_RH2CC: 应≤1474 实际1484",
+    "越窗(软约束) 4623011_07_CC2SLAG: 应≤1520 实际1534",
+    "越窗(软约束) 4623011_09_SLAG2REP: 应≤1525 实际1539",
+    "越窗(软约束) 4623011_11_REP2BOF: 应≤1579 实际1593",
+    "越窗(软约束) 4623328_03_LF2CC: 应≤1458 实际1472",
+    "越窗(软约束) 4623328_05_CC2SLAG: 应≤1501 实际1523",
+    "越窗(软约束) 4623328_07_SLAG2REP: 应≤1506 实际1528",
+    "越窗(软约束) 4623328_09_REP2BOF: 应≤1560 实际1582",
+    "越窗(软约束) 4623012_03_LF2RH: 应≤1463 实际1469",
+    "越窗(软约束) 4623012_05_RH2CC: 应≤1508 实际1514",
+    "越窗(软约束) 4623012_07_CC2SLAG: 应≤1554 实际1575",
+    "越窗(软约束) 4623012_09_SLAG2REP: 应≤1559 实际1580"
+  ],
+  "corridor_conflicts": 169,
+  "segment_minutes": {
+    "BOF_TAP": 5.6,
+    "BOF2LF": 6.0,
+    "LF_PROC": 37.1,
+    "LF2RH": 5.6,
+    "RH_PROC": 38.9,
+    "RH2CC": 5.6,
+    "CAST": 40.7,
+    "CC2SLAG": 2.3,
+    "SLAG_PROC": 1.2,
+    "SLAG2REP": 4.3,
+    "REP_PROC": 47.9,
+    "REP2BOF": 6.0
+  },
+  "segment_calibration": {
+    "BOF_TAP": {
+      "col": "出钢开始至结束时间",
+      "n": 1239,
+      "median": 5.6,
+      "p90": 7.3
+    },
+    "BOF2LF": {
+      "col": "重罐吊起至落到LF待机位时间",
+      "n": 901,
+      "median": 6.0,
+      "p90": 66.3
+    },
+    "LF_PROC": {
+      "col": "LF处理开始至结束时间",
+      "n": 848,
+      "median": 37.1,
+      "p90": 48.2
+    },
+    "RH_PROC": {
+      "col": "RH处理开始至结束时间",
+      "n": 602,
+      "median": 38.9,
+      "p90": 48.1
+    },
+    "RH2CC": {
+      "col": "重罐从RH吊起至铸机接受位时间",
+      "n": 642,
+      "median": 5.6,
+      "p90": 76.7
+    },
+    "CAST": {
+      "col": "浇铸开始至结束时间",
+      "n": 1254,
+      "median": 40.7,
+      "p90": 48.0
+    },
+    "CC2SLAG": {
+      "col": "空罐吊起至翻渣开始时间",
+      "n": 958,
+      "median": 2.3,
+      "p90": 8.6
+    },
+    "SLAG_PROC": {
+      "col": "翻渣开始至结束时间",
+      "n": 958,
+      "median": 1.2,
+      "p90": 2.2
+    }
+  },
+  "crane_stats": {
+    "2": {
+      "jobs": 0,
+      "loaded_min": 0.0,
+      "empty_min": 0.0,
+      "active_min": 0
+    },
+    "3": {
+      "jobs": 129,
+      "loaded_min": 660.0,
+      "empty_min": 149.3,
+      "active_min": 1582
+    },
+    "4": {
+      "jobs": 140,
+      "loaded_min": 702.0,
+      "empty_min": 132.2,
+      "active_min": 1507
+    },
+    "5": {
+      "jobs": 123,
+      "loaded_min": 621.0,
+      "empty_min": 128.7,
+      "active_min": 1492
+    },
+    "1": {
+      "jobs": 0,
+      "loaded_min": 0.0,
+      "empty_min": 0.0,
+      "active_min": 0
+    }
+  },
+  "cranes": {
+    "2": {
+      "cap_t": 150,
+      "x0_m": 0.0
+    },
+    "3": {
+      "cap_t": 450,
+      "x0_m": 60.0
+    },
+    "4": {
+      "cap_t": 450,
+      "x0_m": 120.0
+    },
+    "5": {
+      "cap_t": 450,
+      "x0_m": 180.0
+    },
+    "1": {
+      "cap_t": 150,
+      "x0_m": 240.0
+    }
+  },
+  "crane_order_west_to_east": [
+    2,
+    3,
+    4,
+    5,
+    1
+  ],
+  "station_coordinates_m": {
+    "BOF_C": 0.0,
+    "BOF_A": 60.0,
+    "BOF_B": 60.0,
+    "SLAG": 8.0,
+    "REPAIR": 18.0,
+    "REPAIR1": 15.0,
+    "REPAIR2": 19.0,
+    "REPAIR3": 23.0,
+    "REPAIR4": 27.0,
+    "LF3": 30.0,
+    "LF1": 200.0,
+    "RH2": 55.0,
+    "RH1": 110.0,
+    "CC1": 40.0,
+    "CC2": 95.0,
+    "CC3": 250.0
+  },
+  "assumptions": {
+    "speed_m_per_min": 60.0,
+    "handling_min": 0,
+    "safety_gap_m": 5.0,
+    "laden_crane_pool": [
+      3,
+      4,
+      5
+    ],
+    "empty_crane_pool": [
+      3,
+      4,
+      5
+    ],
+    "coords_note": "工位坐标为示意值，取自布局图相对次序；翻渣位/热修位坐标无附件依据，为假设。",
+    "crane_pool_note": "重罐与空包均只派 3#/4#/5#（450T），依据题面『空包回程基本都用450T』；1#/2#（150T）在本版不参与钢包周转，如需参与加 --allow-150t-empty。"
+  },
+  "known_gaps": [
+    "目标函数 W=wait+early+TARD*tard 的最优分解不唯一：同一 W* 可由不同 wait/early 组合达成（实测固定种子连跑 3 次 W* 恒为 1968，而 wait 在 958~978 间浮动）。故引用等待/提前分量时须注明其为等价最优解之一，跨方案比较应使用 W* 总和。",
+    "轨道冲突用『走廊重叠→时间不重叠』的保守近似，报告 3.2 的位置变量法未实现（规模所限）。",
+    "次目标 R 用『各车活跃时长之和』，非报告定义的逐槽位移和；精确空驶在 travel_stats 中后处理给出。",
+    "连浇约束已按（铸机, 连连浇号）逐浇次加链式约束 next_start ≥ prev_end + eta；但 eta 取实测相邻间隔的 5% 分位并裁到 ≤0（因原计划本身存在倒挂），故允许微量搭接，未强制严格零间隔。",
+    "LF2RH / REP2BOF 附件无实测列，取邻近工段中位近似。"
+  ]
+}

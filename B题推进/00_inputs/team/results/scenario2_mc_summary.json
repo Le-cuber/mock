@@ -1,0 +1,59 @@
+{
+  "phase": "mc",
+  "heats": 30,
+  "samples": 30,
+  "seed": 20261128,
+  "segment_cv": {
+    "BOF_TAP": 0.181,
+    "BOF2LF": 0.231,
+    "LF_PROC": 0.215,
+    "RH_PROC": 0.191,
+    "RH2CC": 0.6,
+    "CAST": 0.101,
+    "CC2SLAG": 0.462,
+    "SLAG_PROC": 0.406,
+    "LF2RH": 0.6
+  },
+  "segment_cv_raw": {
+    "BOF_TAP": 0.277,
+    "BOF2LF": 0.6,
+    "LF_PROC": 0.336,
+    "RH_PROC": 0.215,
+    "RH2CC": 0.6,
+    "CAST": 0.12,
+    "CC2SLAG": 0.6,
+    "SLAG_PROC": 0.39,
+    "LF2RH": 0.6
+  },
+  "baseline": {
+    "status": "OPTIMAL",
+    "W": 1968,
+    "wait": 976,
+    "tard": 0,
+    "late_heats": 0,
+    "crane_jobs": 156,
+    "seconds": 8.7,
+    "heats": 30
+  },
+  "W": {
+    "mean": 7696.5,
+    "p50": 2745.0,
+    "p90": 11236.2,
+    "max": 72506,
+    "min": 2100,
+    "uplift_pct": 291.1
+  },
+  "wait": {
+    "mean": 1833.8,
+    "p90": 2506.1
+  },
+  "tard": {
+    "mean": 5.0,
+    "p90": 8.3,
+    "zero_share": 0.733
+  },
+  "late_heats": {
+    "mean": 0.5,
+    "p90": 1.1
+  }
+}

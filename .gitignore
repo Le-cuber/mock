@@ -1,0 +1,7 @@
+# Local Python and plotting artifacts
+__pycache__/
+*.py[cod]
+.deps/
+.mplcache/
+.mplconfig/
+.venv/

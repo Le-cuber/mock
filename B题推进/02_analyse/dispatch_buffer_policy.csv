@@ -1,0 +1,13 @@
+group,buffer_min,samples,gap_free,delivery_deadlines_met,gap_median_min,p90_gap_min,p90_finish_min
+development,0,256,2,228,26.0,50.0,505.5
+development,3,256,4,226,20.0,44.5,506.0
+development,6,256,21,219,16.0,38.0,507.0
+development,10,256,38,214,11.0,30.5,507.0
+development,15,256,59,196,7.0,24.0,509.0
+development,20,256,76,170,6.0,21.5,514.0
+held_out,0,256,2,224,23.5,48.5,500.5
+held_out,3,256,9,223,19.0,43.0,500.5
+held_out,6,256,18,221,15.0,37.5,501.0
+held_out,10,256,41,219,11.0,31.0,503.5
+held_out,15,256,62,199,7.0,24.5,508.0
+held_out,20,256,80,166,4.0,20.5,511.5

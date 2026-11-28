@@ -1,0 +1,69 @@
+{
+  "assumptions": {
+    "station_coordinates_m": {
+      "BOF_C": 0,
+      "BOF_A": 60,
+      "BOF_B": 60,
+      "SLAG": 8,
+      "REPAIR": 18,
+      "REPAIR1": 15,
+      "REPAIR2": 19,
+      "REPAIR3": 23,
+      "REPAIR4": 27,
+      "LF3": 30,
+      "LF1": 200,
+      "RH2": 55,
+      "RH1": 110,
+      "CC1": 40,
+      "CC2": 95,
+      "CC3": 250
+    },
+    "rail_limits_m": [
+      -20,
+      275
+    ],
+    "order": [
+      2,
+      4,
+      3,
+      5,
+      1
+    ],
+    "gap_m": 5,
+    "speed_m_per_min": 60
+  },
+  "operating_metrics": {
+    "heat_count": 75,
+    "crane_jobs": 392,
+    "facility_jobs": 317,
+    "precedence_violations": 0,
+    "facility_overlaps": 0,
+    "same_crane_overlaps": 0,
+    "cast_adjacent_pairs": 62,
+    "cast_nonzero_handoffs": 14,
+    "cast_gap_minutes": 613,
+    "cast_overlapping_minutes": 0,
+    "wait_from_flattened_ready_min": 4631,
+    "late_window_tasks": 21,
+    "late_window_minutes": 325,
+    "makespan_min": 1634,
+    "eligibility_violations": 0,
+    "early_release_violations": 0,
+    "duration_violations": 0
+  },
+  "same_station_event_pairs": 7,
+  "same_station_time_bins": 7,
+  "reconciled_rail_pair_conflicts": {
+    "cross_crane_clearance": 257,
+    "cross_crane_reposition": 27,
+    "same_crane_deadhead": 79
+  },
+  "archived_rail_pair_conflicts": {
+    "cross_crane_clearance": 286,
+    "cross_crane_reposition": 30,
+    "same_crane_deadhead": 79
+  },
+  "loaded_speed_violations": 0,
+  "initial_reachability_violations": 0,
+  "rail_bound_violations": 0
+}

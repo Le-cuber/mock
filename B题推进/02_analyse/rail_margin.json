@@ -1,0 +1,26 @@
+{
+  "5": {
+    "min_tested_speed_at_5m": 50,
+    "max_tested_gap_at_60": 5,
+    "num_passing": 24,
+    "num_tested": 56
+  },
+  "12": {
+    "min_tested_speed_at_5m": 50,
+    "max_tested_gap_at_60": 5,
+    "num_passing": 24,
+    "num_tested": 56
+  },
+  "20": {
+    "min_tested_speed_at_5m": 55,
+    "max_tested_gap_at_60": 5,
+    "num_passing": 20,
+    "num_tested": 56
+  },
+  "30": {
+    "min_tested_speed_at_5m": 55,
+    "max_tested_gap_at_60": 5,
+    "num_passing": 20,
+    "num_tested": 56
+  }
+}

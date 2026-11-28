@@ -1,0 +1,2283 @@
+{
+  "schedule_jobs": 392,
+  "event_anchors": 784,
+  "scope": "Fixed incumbent. A changed job changes its crane or at least one event time/location.",
+  "common_speed_m_min": 60.0,
+  "gap_m": 5.0,
+  "physical_order_according_to_team_v3": [
+    2,
+    4,
+    3,
+    5,
+    1
+  ],
+  "station_coordinates_schematic": {
+    "BOF_C": 0.0,
+    "BOF_A": 60.0,
+    "BOF_B": 60.0,
+    "SLAG": 8.0,
+    "REPAIR": 18.0,
+    "REPAIR1": 15.0,
+    "REPAIR2": 19.0,
+    "REPAIR3": 23.0,
+    "REPAIR4": 27.0,
+    "LF3": 30.0,
+    "LF1": 200.0,
+    "RH2": 55.0,
+    "RH1": 110.0,
+    "CC1": 40.0,
+    "CC2": 95.0,
+    "CC3": 250.0
+  },
+  "same_time_named_station_pairs": 7,
+  "same_named_station_requires_one_common_coordinate": true,
+  "job_changes_lower_bound_under_point_station_mapping": 7,
+  "point_station_witness_matching": [
+    {
+      "jobs": [
+        {
+          "job": "4623257_05_CC2SLAG",
+          "crane": 3,
+          "time": 260,
+          "station": "CC1",
+          "event": "pickup"
+        },
+        {
+          "job": "4623258_03_LF2CC",
+          "crane": 4,
+          "time": 260,
+          "station": "CC1",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": null
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623260_07_SLAG2REP",
+          "crane": 4,
+          "time": 386,
+          "station": "SLAG",
+          "event": "pickup"
+        },
+        {
+          "job": "4623237_05_CC2SLAG",
+          "crane": 3,
+          "time": 386,
+          "station": "SLAG",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": null
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623016_05_CC2SLAG",
+          "crane": 4,
+          "time": 450,
+          "station": "CC3",
+          "event": "pickup"
+        },
+        {
+          "job": "4623017_03_LF2CC",
+          "crane": 5,
+          "time": 450,
+          "station": "CC3",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": null
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623295_05_CC2SLAG",
+          "crane": 4,
+          "time": 896,
+          "station": "SLAG",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623018_07_SLAG2REP",
+          "crane": 5,
+          "time": 896,
+          "station": "SLAG",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": null
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623296_05_CC2SLAG",
+          "crane": 5,
+          "time": 937,
+          "station": "SLAG",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623019_07_SLAG2REP",
+          "crane": 4,
+          "time": 937,
+          "station": "SLAG",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": null
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623297_05_CC2SLAG",
+          "crane": 3,
+          "time": 978,
+          "station": "SLAG",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623306_07_SLAG2REP",
+          "crane": 4,
+          "time": 978,
+          "station": "SLAG",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": null
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623198_03_LF2CC",
+          "crane": 3,
+          "time": 1173,
+          "station": "LF1",
+          "event": "pickup"
+        },
+        {
+          "job": "4623241_01_BOF2LF",
+          "crane": 5,
+          "time": 1173,
+          "station": "LF1",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": null
+    }
+  ],
+  "conflicting_job_pairs_under_schematic_geometry": 236,
+  "job_changes_lower_bound_under_schematic_geometry": 111,
+  "schematic_witness_matching": [
+    {
+      "jobs": [
+        {
+          "job": "4623011_07_CC2SLAG",
+          "crane": 4,
+          "time": 1529,
+          "station": "CC3",
+          "event": "pickup"
+        },
+        {
+          "job": "4623328_07_SLAG2REP",
+          "crane": 3,
+          "time": 1528,
+          "station": "REPAIR3",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 172.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623016_03_LF2CC",
+          "crane": 3,
+          "time": 399,
+          "station": "LF1",
+          "event": "pickup"
+        },
+        {
+          "job": "4623239_01_BOF2RH",
+          "crane": 3,
+          "time": 399,
+          "station": "RH2",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 145.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623164_07_CC2SLAG",
+          "crane": 4,
+          "time": 743,
+          "station": "CC3",
+          "event": "pickup"
+        },
+        {
+          "job": "4623295_01_BOF2RH",
+          "crane": 5,
+          "time": 744,
+          "station": "BOF_A",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 140.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623255_03_LF2CC",
+          "crane": 4,
+          "time": 130,
+          "station": "LF1",
+          "event": "pickup"
+        },
+        {
+          "job": "4623158_03_LF2RH",
+          "crane": 5,
+          "time": 129,
+          "station": "LF3",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 120.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623308_03_LF2CC",
+          "crane": 3,
+          "time": 1077,
+          "station": "LF1",
+          "event": "pickup"
+        },
+        {
+          "job": "4623298_09_REP2BOF",
+          "crane": 5,
+          "time": 1078,
+          "station": "BOF_A",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 85.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623297_03_RH2CC",
+          "crane": 3,
+          "time": 898,
+          "station": "RH1",
+          "event": "pickup"
+        },
+        {
+          "job": "4623013_01_BOF2LF",
+          "crane": 3,
+          "time": 898,
+          "station": "LF3",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 80.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623164_05_RH2CC",
+          "crane": 4,
+          "time": 698,
+          "station": "CC3",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623294_01_BOF2LF",
+          "crane": 3,
+          "time": 700,
+          "station": "BOF_A",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 75.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623254_07_SLAG2REP",
+          "crane": 4,
+          "time": 144,
+          "station": "REPAIR3",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623194_05_CC2SLAG",
+          "crane": 4,
+          "time": 144,
+          "station": "CC2",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 72.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623299_09_REP2BOF",
+          "crane": 4,
+          "time": 1119,
+          "station": "BOF_B",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623015_09_SLAG2REP",
+          "crane": 3,
+          "time": 1119,
+          "station": "REPAIR2",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 46.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623235_05_CC2SLAG",
+          "crane": 3,
+          "time": 297,
+          "station": "CC2",
+          "event": "pickup"
+        },
+        {
+          "job": "4623237_01_BOF2RH",
+          "crane": 3,
+          "time": 297,
+          "station": "RH2",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 40.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623299_03_RH2CC",
+          "crane": 4,
+          "time": 999,
+          "station": "RH1",
+          "event": "pickup"
+        },
+        {
+          "job": "4623022_01_BOF2LF",
+          "crane": 5,
+          "time": 1000,
+          "station": "LF3",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 30.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623315_09_REP2BOF",
+          "crane": 4,
+          "time": 1494,
+          "station": "REPAIR3",
+          "event": "pickup"
+        },
+        {
+          "job": "4623010_09_SLAG2REP",
+          "crane": 5,
+          "time": 1494,
+          "station": "SLAG",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 25.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623318_07_SLAG2REP",
+          "crane": 4,
+          "time": 1315,
+          "station": "REPAIR1",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623314_03_LF2CC",
+          "crane": 4,
+          "time": 1315,
+          "station": "LF3",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 15.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623019_07_SLAG2REP",
+          "crane": 4,
+          "time": 937,
+          "station": "SLAG",
+          "event": "pickup"
+        },
+        {
+          "job": "4623296_05_CC2SLAG",
+          "crane": 5,
+          "time": 937,
+          "station": "SLAG",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 10.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623013_09_SLAG2REP",
+          "crane": 4,
+          "time": 1037,
+          "station": "REPAIR3",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623022_03_LF2RH",
+          "crane": 4,
+          "time": 1037,
+          "station": "LF3",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 7.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623158_01_BOF2LF",
+          "crane": 4,
+          "time": 86,
+          "station": "BOF_A",
+          "event": "pickup"
+        },
+        {
+          "job": "4623255_01_BOF2LF",
+          "crane": 3,
+          "time": 87,
+          "station": "BOF_C",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 5.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623248_09_REP2BOF",
+          "crane": 3,
+          "time": 630,
+          "station": "REPAIR2",
+          "event": "pickup"
+        },
+        {
+          "job": "4623161_09_SLAG2REP",
+          "crane": 3,
+          "time": 630,
+          "station": "REPAIR1",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 4.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623185_03_LF2CC",
+          "crane": 4,
+          "time": 767,
+          "station": "CC3",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623294_03_LF2RH",
+          "crane": 5,
+          "time": 767,
+          "station": "RH2",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 205.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623392_01_BOF2LF",
+          "crane": 3,
+          "time": 529,
+          "station": "LF1",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623240_05_CC2SLAG",
+          "crane": 5,
+          "time": 529,
+          "station": "SLAG",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 197.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623395_03_LF2CC",
+          "crane": 3,
+          "time": 724,
+          "station": "LF3",
+          "event": "pickup"
+        },
+        {
+          "job": "4623185_01_BOF2LF",
+          "crane": 3,
+          "time": 724,
+          "station": "LF1",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 170.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623257_01_BOF2LF",
+          "crane": 3,
+          "time": 173,
+          "station": "LF1",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623160_01_BOF2LF",
+          "crane": 3,
+          "time": 174,
+          "station": "BOF_C",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 140.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623183_05_CC2SLAG",
+          "crane": 4,
+          "time": 368,
+          "station": "CC3",
+          "event": "pickup"
+        },
+        {
+          "job": "4623246_01_BOF2LF",
+          "crane": 3,
+          "time": 370,
+          "station": "BOF_C",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 135.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623183_03_LF2CC",
+          "crane": 3,
+          "time": 327,
+          "station": "CC3",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623261_01_BOF2LF",
+          "crane": 3,
+          "time": 329,
+          "station": "BOF_C",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 130.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623184_03_LF2CC",
+          "crane": 3,
+          "time": 365,
+          "station": "CC3",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623258_09_REP2BOF",
+          "crane": 5,
+          "time": 363,
+          "station": "REPAIR3",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 112.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623160_03_LF2RH",
+          "crane": 3,
+          "time": 226,
+          "station": "RH1",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623158_07_CC2SLAG",
+          "crane": 5,
+          "time": 226,
+          "station": "SLAG",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 107.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623299_05_CC2SLAG",
+          "crane": 3,
+          "time": 1060,
+          "station": "SLAG",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623015_05_RH2CC",
+          "crane": 3,
+          "time": 1060,
+          "station": "RH1",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 102.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623257_07_SLAG2REP",
+          "crane": 3,
+          "time": 267,
+          "station": "REPAIR3",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623160_05_RH2CC",
+          "crane": 3,
+          "time": 267,
+          "station": "RH1",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 87.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623016_05_CC2SLAG",
+          "crane": 4,
+          "time": 450,
+          "station": "CC3",
+          "event": "pickup"
+        },
+        {
+          "job": "4623248_01_BOF2LF",
+          "crane": 3,
+          "time": 448,
+          "station": "BOF_A",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 75.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623235_01_BOF2RH",
+          "crane": 4,
+          "time": 205,
+          "station": "BOF_B",
+          "event": "pickup"
+        },
+        {
+          "job": "4623194_09_REP2BOF",
+          "crane": 3,
+          "time": 205,
+          "station": "BOF_C",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 65.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623162_11_REP2BOF",
+          "crane": 4,
+          "time": 733,
+          "station": "BOF_B",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623394_05_CC2SLAG",
+          "crane": 3,
+          "time": 733,
+          "station": "SLAG",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 57.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623296_03_RH2CC",
+          "crane": 4,
+          "time": 833,
+          "station": "RH1",
+          "event": "pickup"
+        },
+        {
+          "job": "4623395_09_REP2BOF",
+          "crane": 3,
+          "time": 833,
+          "station": "BOF_B",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 55.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623299_01_BOF2RH",
+          "crane": 5,
+          "time": 960,
+          "station": "RH1",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623015_01_BOF2LF",
+          "crane": 5,
+          "time": 960,
+          "station": "BOF_A",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 50.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623013_07_CC2SLAG",
+          "crane": 4,
+          "time": 1027,
+          "station": "CC3",
+          "event": "pickup"
+        },
+        {
+          "job": "4623298_07_SLAG2REP",
+          "crane": 3,
+          "time": 1024,
+          "station": "REPAIR4",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 48.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623238_07_SLAG2REP",
+          "crane": 3,
+          "time": 441,
+          "station": "SLAG",
+          "event": "pickup"
+        },
+        {
+          "job": "4623240_01_BOF2RH",
+          "crane": 3,
+          "time": 441,
+          "station": "RH2",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 47.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623294_11_REP2BOF",
+          "crane": 3,
+          "time": 955,
+          "station": "REPAIR1",
+          "event": "pickup"
+        },
+        {
+          "job": "4623295_09_REP2BOF",
+          "crane": 3,
+          "time": 955,
+          "station": "BOF_A",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 45.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623260_07_SLAG2REP",
+          "crane": 4,
+          "time": 390,
+          "station": "REPAIR2",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623238_03_RH2CC",
+          "crane": 4,
+          "time": 390,
+          "station": "RH2",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 36.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623161_05_RH2CC",
+          "crane": 3,
+          "time": 579,
+          "station": "CC3",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623392_03_LF2CC",
+          "crane": 5,
+          "time": 576,
+          "station": "CC1",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 35.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623236_03_RH2CC",
+          "crane": 4,
+          "time": 302,
+          "station": "CC2",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623258_05_CC2SLAG",
+          "crane": 3,
+          "time": 303,
+          "station": "SLAG",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 32.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623294_07_CC2SLAG",
+          "crane": 3,
+          "time": 853,
+          "station": "CC2",
+          "event": "pickup"
+        },
+        {
+          "job": "4623186_05_CC2SLAG",
+          "crane": 5,
+          "time": 854,
+          "station": "SLAG",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 32.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623317_03_RH2CC",
+          "crane": 4,
+          "time": 1198,
+          "station": "CC2",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623197_07_SLAG2REP",
+          "crane": 3,
+          "time": 1197,
+          "station": "SLAG",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 32.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623197_09_REP2BOF",
+          "crane": 3,
+          "time": 1255,
+          "station": "BOF_A",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623312_03_LF2CC",
+          "crane": 3,
+          "time": 1255,
+          "station": "LF3",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 30.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623163_05_RH2CC",
+          "crane": 4,
+          "time": 655,
+          "station": "CC3",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623164_03_LF2RH",
+          "crane": 3,
+          "time": 653,
+          "station": "RH1",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 25.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623257_03_LF2CC",
+          "crane": 4,
+          "time": 211,
+          "station": "LF1",
+          "event": "pickup"
+        },
+        {
+          "job": "4623258_01_BOF2LF",
+          "crane": 3,
+          "time": 209,
+          "station": "BOF_A",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 25.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623321_09_REP2BOF",
+          "crane": 3,
+          "time": 1541,
+          "station": "REPAIR2",
+          "event": "pickup"
+        },
+        {
+          "job": "4623327_09_REP2BOF",
+          "crane": 5,
+          "time": 1541,
+          "station": "BOF_C",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 24.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623009_09_SLAG2REP",
+          "crane": 4,
+          "time": 1453,
+          "station": "SLAG",
+          "event": "pickup"
+        },
+        {
+          "job": "4623314_09_REP2BOF",
+          "crane": 5,
+          "time": 1453,
+          "station": "BOF_C",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 18.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623015_07_CC2SLAG",
+          "crane": 3,
+          "time": 1109,
+          "station": "CC3",
+          "event": "pickup"
+        },
+        {
+          "job": "4623316_01_BOF2RH",
+          "crane": 3,
+          "time": 1106,
+          "station": "RH2",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 15.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623306_05_CC2SLAG",
+          "crane": 3,
+          "time": 972,
+          "station": "CC1",
+          "event": "pickup"
+        },
+        {
+          "job": "4623014_03_LF2RH",
+          "crane": 5,
+          "time": 972,
+          "station": "LF3",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 15.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623248_07_SLAG2REP",
+          "crane": 4,
+          "time": 550,
+          "station": "SLAG",
+          "event": "pickup"
+        },
+        {
+          "job": "4623163_01_BOF2LF",
+          "crane": 3,
+          "time": 550,
+          "station": "BOF_C",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 13.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623310_07_SLAG2REP",
+          "crane": 4,
+          "time": 1233,
+          "station": "SLAG",
+          "event": "pickup"
+        },
+        {
+          "job": "4623316_07_SLAG2REP",
+          "crane": 4,
+          "time": 1233,
+          "station": "REPAIR2",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 11.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623396_09_REP2BOF",
+          "crane": 5,
+          "time": 900,
+          "station": "REPAIR2",
+          "event": "pickup"
+        },
+        {
+          "job": "4623018_07_SLAG2REP",
+          "crane": 5,
+          "time": 900,
+          "station": "REPAIR4",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 8.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623198_03_LF2CC",
+          "crane": 3,
+          "time": 1173,
+          "station": "LF1",
+          "event": "pickup"
+        },
+        {
+          "job": "4623241_01_BOF2LF",
+          "crane": 5,
+          "time": 1173,
+          "station": "LF1",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 5.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623159_09_SLAG2REP",
+          "crane": 4,
+          "time": 281,
+          "station": "SLAG",
+          "event": "pickup"
+        },
+        {
+          "job": "4623158_11_REP2BOF",
+          "crane": 5,
+          "time": 281,
+          "station": "REPAIR1",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 3.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623019_05_CC2SLAG",
+          "crane": 4,
+          "time": 931,
+          "station": "CC3",
+          "event": "pickup"
+        },
+        {
+          "job": "4623306_03_LF2CC",
+          "crane": 4,
+          "time": 931,
+          "station": "CC1",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 210.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623184_05_CC2SLAG",
+          "crane": 4,
+          "time": 409,
+          "station": "CC3",
+          "event": "pickup"
+        },
+        {
+          "job": "4623247_01_BOF2LF",
+          "crane": 3,
+          "time": 410,
+          "station": "BOF_C",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 195.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623022_05_RH2CC",
+          "crane": 4,
+          "time": 1088,
+          "station": "CC3",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623307_05_CC2SLAG",
+          "crane": 5,
+          "time": 1089,
+          "station": "SLAG",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 192.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623015_03_LF2RH",
+          "crane": 3,
+          "time": 1003,
+          "station": "LF1",
+          "event": "pickup"
+        },
+        {
+          "job": "4623019_09_REP2BOF",
+          "crane": 5,
+          "time": 1003,
+          "station": "REPAIR1",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 190.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623010_07_CC2SLAG",
+          "crane": 3,
+          "time": 1488,
+          "station": "CC3",
+          "event": "pickup"
+        },
+        {
+          "job": "4623321_07_SLAG2REP",
+          "crane": 5,
+          "time": 1489,
+          "station": "SLAG",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 187.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623159_07_CC2SLAG",
+          "crane": 4,
+          "time": 275,
+          "station": "CC3",
+          "event": "pickup"
+        },
+        {
+          "job": "4623256_09_REP2BOF",
+          "crane": 5,
+          "time": 274,
+          "station": "REPAIR2",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 181.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623394_03_LF2CC",
+          "crane": 3,
+          "time": 684,
+          "station": "LF1",
+          "event": "pickup"
+        },
+        {
+          "job": "4623392_09_REP2BOF",
+          "crane": 5,
+          "time": 684,
+          "station": "REPAIR4",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 178.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623160_07_CC2SLAG",
+          "crane": 4,
+          "time": 316,
+          "station": "CC3",
+          "event": "pickup"
+        },
+        {
+          "job": "4623257_09_REP2BOF",
+          "crane": 5,
+          "time": 315,
+          "station": "REPAIR3",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 177.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623313_03_LF2CC",
+          "crane": 5,
+          "time": 1273,
+          "station": "CC1",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623242_03_LF2CC",
+          "crane": 5,
+          "time": 1273,
+          "station": "LF1",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 160.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623163_03_LF2RH",
+          "crane": 3,
+          "time": 608,
+          "station": "RH2",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623393_03_LF2CC",
+          "crane": 3,
+          "time": 608,
+          "station": "LF1",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 145.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623238_09_REP2BOF",
+          "crane": 3,
+          "time": 540,
+          "station": "BOF_B",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623391_03_LF2CC",
+          "crane": 3,
+          "time": 540,
+          "station": "LF1",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 140.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623308_01_BOF2LF",
+          "crane": 4,
+          "time": 1018,
+          "station": "LF1",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623298_05_CC2SLAG",
+          "crane": 3,
+          "time": 1019,
+          "station": "SLAG",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 137.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623011_05_RH2CC",
+          "crane": 4,
+          "time": 1484,
+          "station": "CC3",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623327_05_CC2SLAG",
+          "crane": 3,
+          "time": 1482,
+          "station": "SLAG",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 127.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623315_07_SLAG2REP",
+          "crane": 3,
+          "time": 1442,
+          "station": "SLAG",
+          "event": "pickup"
+        },
+        {
+          "job": "4623010_05_RH2CC",
+          "crane": 3,
+          "time": 1440,
+          "station": "CC3",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 122.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623197_01_BOF2LF",
+          "crane": 4,
+          "time": 1099,
+          "station": "LF1",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623310_01_BOF2LF",
+          "crane": 3,
+          "time": 1098,
+          "station": "LF3",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 115.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623298_03_RH2CC",
+          "crane": 3,
+          "time": 941,
+          "station": "RH1",
+          "event": "pickup"
+        },
+        {
+          "job": "4623013_03_LF2RH",
+          "crane": 3,
+          "time": 941,
+          "station": "RH2",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 55.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623013_05_RH2CC",
+          "crane": 3,
+          "time": 986,
+          "station": "CC3",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623297_07_SLAG2REP",
+          "crane": 5,
+          "time": 983,
+          "station": "REPAIR3",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 52.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623298_01_BOF2RH",
+          "crane": 4,
+          "time": 894,
+          "station": "RH1",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623018_05_CC2SLAG",
+          "crane": 5,
+          "time": 895,
+          "station": "SLAG",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 52.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623310_03_LF2CC",
+          "crane": 5,
+          "time": 1135,
+          "station": "LF3",
+          "event": "pickup"
+        },
+        {
+          "job": "4623198_01_BOF2LF",
+          "crane": 5,
+          "time": 1133,
+          "station": "LF1",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 50.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623242_05_CC2SLAG",
+          "crane": 3,
+          "time": 1320,
+          "station": "CC3",
+          "event": "pickup"
+        },
+        {
+          "job": "4623312_07_SLAG2REP",
+          "crane": 5,
+          "time": 1317,
+          "station": "REPAIR4",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 48.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623297_01_BOF2RH",
+          "crane": 4,
+          "time": 848,
+          "station": "RH1",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623396_05_CC2SLAG",
+          "crane": 3,
+          "time": 847,
+          "station": "SLAG",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 47.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623314_07_SLAG2REP",
+          "crane": 3,
+          "time": 1395,
+          "station": "SLAG",
+          "event": "pickup"
+        },
+        {
+          "job": "4623010_03_LF2RH",
+          "crane": 3,
+          "time": 1395,
+          "station": "RH2",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 47.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623309_09_SLAG2REP",
+          "crane": 5,
+          "time": 1194,
+          "station": "REPAIR4",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623318_01_BOF2RH",
+          "crane": 5,
+          "time": 1194,
+          "station": "BOF_B",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 33.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623294_05_RH2CC",
+          "crane": 4,
+          "time": 812,
+          "station": "CC2",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623185_05_CC2SLAG",
+          "crane": 3,
+          "time": 813,
+          "station": "SLAG",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 32.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623314_05_CC2SLAG",
+          "crane": 5,
+          "time": 1392,
+          "station": "CC1",
+          "event": "pickup"
+        },
+        {
+          "job": "4623320_05_CC2SLAG",
+          "crane": 5,
+          "time": 1392,
+          "station": "SLAG",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 32.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623314_01_BOF2LF",
+          "crane": 4,
+          "time": 1269,
+          "station": "LF3",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623317_05_CC2SLAG",
+          "crane": 3,
+          "time": 1269,
+          "station": "SLAG",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 27.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623240_09_REP2BOF",
+          "crane": 3,
+          "time": 588,
+          "station": "BOF_B",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623391_05_CC2SLAG",
+          "crane": 3,
+          "time": 588,
+          "station": "CC1",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 20.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623317_09_REP2BOF",
+          "crane": 4,
+          "time": 1351,
+          "station": "BOF_B",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623313_05_CC2SLAG",
+          "crane": 4,
+          "time": 1351,
+          "station": "CC1",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 20.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623309_07_CC2SLAG",
+          "crane": 4,
+          "time": 1189,
+          "station": "SLAG",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623308_09_REP2BOF",
+          "crane": 5,
+          "time": 1189,
+          "station": "BOF_C",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 18.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623161_07_CC2SLAG",
+          "crane": 3,
+          "time": 620,
+          "station": "CC3",
+          "event": "pickup"
+        },
+        {
+          "job": "4623017_09_REP2BOF",
+          "crane": 5,
+          "time": 617,
+          "station": "BOF_A",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 15.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623319_09_REP2BOF",
+          "crane": 4,
+          "time": 1411,
+          "station": "BOF_A",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623313_09_REP2BOF",
+          "crane": 5,
+          "time": 1412,
+          "station": "BOF_C",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 10.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623236_01_BOF2RH",
+          "crane": 4,
+          "time": 248,
+          "station": "BOF_B",
+          "event": "pickup"
+        },
+        {
+          "job": "4623259_01_BOF2LF",
+          "crane": 3,
+          "time": 249,
+          "station": "BOF_C",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 5.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623258_03_LF2CC",
+          "crane": 4,
+          "time": 260,
+          "station": "CC1",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623257_05_CC2SLAG",
+          "crane": 3,
+          "time": 260,
+          "station": "CC1",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 5.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623306_07_SLAG2REP",
+          "crane": 4,
+          "time": 978,
+          "station": "SLAG",
+          "event": "pickup"
+        },
+        {
+          "job": "4623297_05_CC2SLAG",
+          "crane": 3,
+          "time": 978,
+          "station": "SLAG",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 5.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623198_07_SLAG2REP",
+          "crane": 4,
+          "time": 1242,
+          "station": "REPAIR3",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623309_11_REP2BOF",
+          "crane": 3,
+          "time": 1242,
+          "station": "REPAIR4",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 1.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623317_07_SLAG2REP",
+          "crane": 4,
+          "time": 1274,
+          "station": "REPAIR1",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623241_05_CC2SLAG",
+          "crane": 4,
+          "time": 1274,
+          "station": "CC3",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 235.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623164_11_REP2BOF",
+          "crane": 5,
+          "time": 804,
+          "station": "REPAIR",
+          "event": "pickup"
+        },
+        {
+          "job": "4623186_03_LF2CC",
+          "crane": 5,
+          "time": 804,
+          "station": "CC3",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 232.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623197_03_LF2CC",
+          "crane": 3,
+          "time": 1142,
+          "station": "CC3",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623307_09_REP2BOF",
+          "crane": 5,
+          "time": 1142,
+          "station": "REPAIR4",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 228.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623260_09_REP2BOF",
+          "crane": 5,
+          "time": 444,
+          "station": "BOF_C",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623017_03_LF2CC",
+          "crane": 5,
+          "time": 444,
+          "station": "LF1",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 200.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623022_07_CC2SLAG",
+          "crane": 4,
+          "time": 1150,
+          "station": "CC3",
+          "event": "pickup"
+        },
+        {
+          "job": "4623311_01_BOF2LF",
+          "crane": 5,
+          "time": 1148,
+          "station": "BOF_C",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 140.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623018_01_BOF2LF",
+          "crane": 4,
+          "time": 805,
+          "station": "LF1",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623396_03_LF2CC",
+          "crane": 3,
+          "time": 804,
+          "station": "CC1",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 105.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623161_03_LF2RH",
+          "crane": 4,
+          "time": 534,
+          "station": "RH1",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623240_07_SLAG2REP",
+          "crane": 3,
+          "time": 534,
+          "station": "REPAIR1",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 100.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623312_05_CC2SLAG",
+          "crane": 3,
+          "time": 1312,
+          "station": "SLAG",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623009_01_BOF2LF",
+          "crane": 3,
+          "time": 1312,
+          "station": "BOF_A",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 52.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623238_05_CC2SLAG",
+          "crane": 4,
+          "time": 439,
+          "station": "SLAG",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623239_03_RH2CC",
+          "crane": 4,
+          "time": 439,
+          "station": "RH2",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 47.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623017_05_CC2SLAG",
+          "crane": 3,
+          "time": 491,
+          "station": "CC3",
+          "event": "pickup"
+        },
+        {
+          "job": "4623248_03_LF2CC",
+          "crane": 5,
+          "time": 494,
+          "station": "LF3",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 45.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623009_07_CC2SLAG",
+          "crane": 3,
+          "time": 1447,
+          "station": "CC3",
+          "event": "pickup"
+        },
+        {
+          "job": "4623321_03_RH2CC",
+          "crane": 5,
+          "time": 1445,
+          "station": "CC2",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 40.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623320_03_RH2CC",
+          "crane": 3,
+          "time": 1346,
+          "station": "CC2",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623010_01_BOF2LF",
+          "crane": 3,
+          "time": 1346,
+          "station": "BOF_A",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 35.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623313_01_BOF2LF",
+          "crane": 3,
+          "time": 1230,
+          "station": "LF3",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623242_01_BOF2LF",
+          "crane": 3,
+          "time": 1230,
+          "station": "BOF_B",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 30.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623319_05_CC2SLAG",
+          "crane": 5,
+          "time": 1352,
+          "station": "SLAG",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623009_03_LF2RH",
+          "crane": 5,
+          "time": 1355,
+          "station": "LF1",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 12.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623310_09_REP2BOF",
+          "crane": 4,
+          "time": 1303,
+          "station": "BOF_B",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623315_01_BOF2LF",
+          "crane": 3,
+          "time": 1304,
+          "station": "BOF_C",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 5.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623162_05_RH2CC",
+          "crane": 4,
+          "time": 610,
+          "station": "RH2",
+          "event": "pickup"
+        },
+        {
+          "job": "4623164_01_BOF2LF",
+          "crane": 4,
+          "time": 610,
+          "station": "LF1",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 145.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623391_01_BOF2LF",
+          "crane": 3,
+          "time": 489,
+          "station": "LF1",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623239_05_CC2SLAG",
+          "crane": 5,
+          "time": 488,
+          "station": "SLAG",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 137.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623310_05_CC2SLAG",
+          "crane": 5,
+          "time": 1230,
+          "station": "SLAG",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623198_05_CC2SLAG",
+          "crane": 5,
+          "time": 1232,
+          "station": "CC3",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 122.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623327_01_BOF2LF",
+          "crane": 4,
+          "time": 1345,
+          "station": "LF1",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623241_09_REP2BOF",
+          "crane": 5,
+          "time": 1344,
+          "station": "BOF_A",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 90.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623396_07_SLAG2REP",
+          "crane": 3,
+          "time": 848,
+          "station": "SLAG",
+          "event": "pickup"
+        },
+        {
+          "job": "4623019_01_BOF2LF",
+          "crane": 3,
+          "time": 845,
+          "station": "LF1",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 12.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623318_09_REP2BOF",
+          "crane": 4,
+          "time": 1398,
+          "station": "REPAIR1",
+          "event": "pickup"
+        },
+        {
+          "job": "4623320_07_SLAG2REP",
+          "crane": 5,
+          "time": 1398,
+          "station": "REPAIR2",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 6.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623197_05_CC2SLAG",
+          "crane": 3,
+          "time": 1191,
+          "station": "CC3",
+          "event": "pickup"
+        },
+        {
+          "job": "4623312_01_BOF2LF",
+          "crane": 3,
+          "time": 1189,
+          "station": "LF3",
+          "event": "dropoff"
+        }
+      ],
+      "deficit_m_or_null": 100.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623161_01_BOF2LF",
+          "crane": 4,
+          "time": 488,
+          "station": "LF3",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623237_09_REP2BOF",
+          "crane": 5,
+          "time": 488,
+          "station": "REPAIR2",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 21.0
+    },
+    {
+      "jobs": [
+        {
+          "job": "4623315_03_LF2CC",
+          "crane": 4,
+          "time": 1398,
+          "station": "CC1",
+          "event": "dropoff"
+        },
+        {
+          "job": "4623328_01_BOF2LF",
+          "crane": 5,
+          "time": 1398,
+          "station": "BOF_C",
+          "event": "pickup"
+        }
+      ],
+      "deficit_m_or_null": 50.0
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "jobs": 392,
+  "zones": 13,
+  "accel_m_per_s2": 0.1,
+  "decel_m_per_s2": 0.15,
+  "cap_m_per_min": 30.0,
+  "zone_halfwidth_m": 3,
+  "gear_results": [
+    {
+      "gear_m_min": 30,
+      "travel_minutes": 887.088888888889,
+      "uncapped_minutes": 887.0888888888888,
+      "longest_travel_min": 8.136111111111111,
+      "travel_longer_than_job": 61,
+      "direction_asymmetric_jobs": 0
+    },
+    {
+      "gear_m_min": 60,
+      "travel_minutes": 624.9607181650392,
+      "uncapped_minutes": 484.3099900904229,
+      "longest_travel_min": 5.2715768409893276,
+      "travel_longer_than_job": 46,
+      "direction_asymmetric_jobs": 150
+    },
+    {
+      "gear_m_min": 90,
+      "travel_minutes": 561.8459352786983,
+      "uncapped_minutes": 366.7826278908469,
+      "longest_travel_min": 4.53866365180437,
+      "travel_longer_than_job": 19,
+      "direction_asymmetric_jobs": 150
+    },
+    {
+      "gear_m_min": 120,
+      "travel_minutes": 539.9449685302059,
+      "uncapped_minutes": 318.1659713866969,
+      "longest_travel_min": 4.279635874026593,
+      "travel_longer_than_job": 19,
+      "direction_asymmetric_jobs": 150
+    }
+  ],
+  "constant_60_reference_minutes": 429.93333333333334
+}

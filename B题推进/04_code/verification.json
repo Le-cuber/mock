@@ -1,0 +1,74 @@
+{
+  "outage_3_18": {
+    "status": "PASS",
+    "transfer_profiles": 26,
+    "knots": 48,
+    "minimum_gap_m": 5.0,
+    "maximum_speed_m_per_min": 60.0,
+    "frozen_prefix_checked": true
+  },
+  "outage_3_8": {
+    "status": "PASS",
+    "transfer_profiles": 26,
+    "knots": 49,
+    "minimum_gap_m": 5.0,
+    "maximum_speed_m_per_min": 60.0,
+    "frozen_prefix_checked": true
+  },
+  "outage_5_18": {
+    "status": "PASS",
+    "transfer_profiles": 26,
+    "knots": 47,
+    "minimum_gap_m": 5.0,
+    "maximum_speed_m_per_min": 60.0,
+    "frozen_prefix_checked": true
+  },
+  "repaired_12": {
+    "status": "PASS",
+    "transfer_profiles": 63,
+    "knots": 110,
+    "minimum_gap_m": 5.0,
+    "maximum_speed_m_per_min": 60.0,
+    "frozen_prefix_checked": false
+  },
+  "repaired_20": {
+    "status": "PASS",
+    "transfer_profiles": 103,
+    "knots": 166,
+    "minimum_gap_m": 5.0,
+    "maximum_speed_m_per_min": 60.0,
+    "frozen_prefix_checked": false
+  },
+  "repaired_30": {
+    "status": "PASS",
+    "transfer_profiles": 156,
+    "knots": 260,
+    "minimum_gap_m": 5.0,
+    "maximum_speed_m_per_min": 60.0,
+    "frozen_prefix_checked": false
+  },
+  "repaired_5_exact": {
+    "status": "PASS",
+    "transfer_profiles": 26,
+    "knots": 49,
+    "minimum_gap_m": 5.0,
+    "maximum_speed_m_per_min": 60.0,
+    "frozen_prefix_checked": false
+  },
+  "shock_5": {
+    "status": "PASS",
+    "transfer_profiles": 26,
+    "knots": 45,
+    "minimum_gap_m": 5.0,
+    "maximum_speed_m_per_min": 56.75,
+    "frozen_prefix_checked": true
+  },
+  "shock_8": {
+    "status": "PASS",
+    "transfer_profiles": 26,
+    "knots": 47,
+    "minimum_gap_m": 5.0,
+    "maximum_speed_m_per_min": 60.0,
+    "frozen_prefix_checked": true
+  }
+}

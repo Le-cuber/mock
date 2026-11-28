@@ -1,0 +1,114 @@
+{
+  "input_metrics": {
+    "heat_count": 20,
+    "crane_jobs": 103,
+    "facility_jobs": 83,
+    "precedence_violations": 0,
+    "facility_overlaps": 0,
+    "same_crane_overlaps": 0,
+    "cast_adjacent_pairs": 16,
+    "cast_nonzero_handoffs": 4,
+    "cast_gap_minutes": 41,
+    "cast_overlapping_minutes": 0,
+    "wait_from_flattened_ready_min": 501,
+    "late_window_tasks": 0,
+    "late_window_minutes": 0,
+    "makespan_min": 569,
+    "eligibility_violations": 0,
+    "early_release_violations": 0,
+    "duration_violations": 0
+  },
+  "attempts": [
+    {
+      "iteration": 1,
+      "status": "OPTIMAL",
+      "secs": 137.254,
+      "rail_pair_assignments_seen": 47277,
+      "solver_objective": 2485832.0,
+      "solver_lower_bound": 2485832.0,
+      "pair_conflicts": 0
+    }
+  ],
+  "certified": true,
+  "assumptions": {
+    "gap_m": 5,
+    "speed_m_per_min": 60,
+    "rail_bounds_m": [
+      -20,
+      275
+    ],
+    "initial_positions_m": {
+      "2": 0,
+      "4": 60,
+      "3": 120,
+      "5": 180,
+      "1": 240
+    },
+    "order": [
+      2,
+      4,
+      3,
+      5,
+      1
+    ],
+    "station_coordinates_m": {
+      "BOF_C": 0,
+      "BOF_A": 60,
+      "BOF_B": 60,
+      "SLAG": 8,
+      "REPAIR": 18,
+      "REPAIR1": 15,
+      "REPAIR2": 19,
+      "REPAIR3": 23,
+      "REPAIR4": 27,
+      "LF3": 30,
+      "LF1": 200,
+      "RH2": 55,
+      "RH1": 110,
+      "CC1": 40,
+      "CC2": 95,
+      "CC3": 250
+    },
+    "legacy_deadline_is_soft": true,
+    "max_late_limit_min": 0,
+    "continuity_rule": "equality for consecutive cast_seq on each included campaign",
+    "repair_scope": "fixed included heat routes, machine assignments and processing times",
+    "nonmodeled": "accepting-arm/buffer capacity, transfer-car positions, thermal dynamics, recovery beyond subset"
+  },
+  "output_metrics": {
+    "heat_count": 20,
+    "crane_jobs": 103,
+    "facility_jobs": 83,
+    "precedence_violations": 0,
+    "facility_overlaps": 0,
+    "same_crane_overlaps": 0,
+    "cast_adjacent_pairs": 16,
+    "cast_nonzero_handoffs": 0,
+    "cast_gap_minutes": 0,
+    "cast_overlapping_minutes": 0,
+    "wait_from_flattened_ready_min": 1019,
+    "late_window_tasks": 0,
+    "late_window_minutes": 0,
+    "makespan_min": 570,
+    "eligibility_violations": 0,
+    "early_release_violations": 0,
+    "duration_violations": 0
+  },
+  "team_objective_parts": {
+    "W": 1586,
+    "makespan": 570,
+    "lexicographic_bound": 2485832.0
+  },
+  "pair_conflicts": 0,
+  "trajectory_knots": 166,
+  "min_clearance_m": 5.0,
+  "max_speed_m_per_min": 60.0,
+  "movement_m": {
+    "2": 10.0,
+    "4": 1899.0,
+    "3": 4040.0,
+    "5": 5920.0,
+    "1": 20.0
+  },
+  "movement_at_limit_equivalent_min": 198.15
+}

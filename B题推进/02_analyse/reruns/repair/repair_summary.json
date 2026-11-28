@@ -1,0 +1,40 @@
+{
+  "baseline": {
+    "wait": 957,
+    "tard": 0,
+    "early": 1011,
+    "late_heats": 0,
+    "makespan": 766,
+    "W_star": 1968,
+    "status": "OPTIMAL",
+    "seconds": 38.0
+  },
+  "targets": {
+    "t_peak": 387,
+    "busiest_crane": 3,
+    "heat": "4623017",
+    "lf_heat": "4623017"
+  },
+  "heats": 30,
+  "rows": 72,
+  "by_strategy": {
+    "S1 right-shift": {
+      "d_wait": 791.7,
+      "d_tard": 106.4,
+      "d_late": 1.9,
+      "seconds": 0.0
+    },
+    "S2 match-up": {
+      "d_wait": 33.5,
+      "d_tard": 0.3,
+      "d_late": 0.1,
+      "seconds": 0.8
+    },
+    "S3 re-optimise": {
+      "d_wait": 40.3,
+      "d_tard": 0.3,
+      "d_late": 0.1,
+      "seconds": 6.3
+    }
+  }
+}

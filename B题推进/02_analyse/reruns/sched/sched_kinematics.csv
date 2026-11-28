@@ -1,0 +1,6 @@
+﻿config,gear,kinematic,status,W,wait,tard,late_heats,crane_jobs,seconds,heats
+constant 60 m/min (Scenario 1),60,False,OPTIMAL,1968,975,0,0,156,35.9,30
+kinematic gear 30 m/min,30,True,OPTIMAL,1959,965,0,0,156,26.7,30
+kinematic gear 60 m/min,60,True,OPTIMAL,1968,974,0,0,156,17.1,30
+kinematic gear 90 m/min,90,True,OPTIMAL,1968,985,0,0,156,26.7,30
+kinematic gear 120 m/min,120,True,OPTIMAL,1968,974,0,0,156,18.2,30

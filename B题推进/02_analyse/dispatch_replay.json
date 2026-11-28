@@ -1,0 +1,49 @@
+{
+  "seed": 20261128,
+  "samples": 256,
+  "heat_count": 12,
+  "eligible_same_cast_handoffs": 8,
+  "deterministic_with_motion": {
+    "makespan_min": 469,
+    "same_cast_gaps": 0,
+    "cast_gap_minutes": 0,
+    "late_caster_deliveries": 0,
+    "caster_delivery_tard_min": 0,
+    "start_slippage_min": 13
+  },
+  "stochastic_aggregates": {
+    "makespan_min": {
+      "mean": 484.375,
+      "p50": 481.0,
+      "p90": 505.5
+    },
+    "same_cast_gaps": {
+      "mean": 3.71875,
+      "p50": 4.0,
+      "p90": 6.0
+    },
+    "cast_gap_minutes": {
+      "mean": 27.58203125,
+      "p50": 26.0,
+      "p90": 50.0
+    },
+    "late_caster_deliveries": {
+      "mean": 0.18359375,
+      "p50": 0.0,
+      "p90": 1.0
+    },
+    "caster_delivery_tard_min": {
+      "mean": 1.22265625,
+      "p50": 0.0,
+      "p90": 1.0
+    },
+    "start_slippage_min": {
+      "mean": 498.01171875,
+      "p50": 419.5,
+      "p90": 856.5
+    }
+  },
+  "all_cast_handoffs_preserved": 2,
+  "no_caster_delivery_deadline_misses": 228,
+  "interpretation": "Frozen assignment/resource order and nominal-start floors; no future action uses a realized duration before observed completion. After retiming there is no shared-rail clearance proof. Test is a stress diagnostic for synchronization, not an executable dispatch."
+}

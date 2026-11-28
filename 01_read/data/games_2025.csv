@@ -1,0 +1,287 @@
+date,home,away,home_points,away_points,venue,attendance
+May 16,Washington,Atlanta,94,90,CareFirst Arena,4200
+May 16,Dallas,Minnesota,84,99,College Park Center,6251
+May 16,Golden State,Los Angeles,67,84,Chase Center,18064
+May 17,New York,Las Vegas,92,78,Barclays Center,17344
+May 17,Indiana,Chicago,93,58,Gainbridge Fieldhouse,17274
+May 17,Phoenix,Seattle,81,59,PHX Arena,10623
+May 18,Connecticut,Washington,85,90,Mohegan Sun Arena,7834
+May 18,Los Angeles,Minnesota,75,89,Crypto.com Arena,11170
+May 19,Dallas,Seattle,71,79,College Park Center,6137
+May 20,Connecticut,Las Vegas,62,87,Mohegan Sun Arena,8179
+May 20,Indiana,Atlanta,90,91,Gainbridge Fieldhouse,16269
+May 21,Minnesota,Dallas,85,81,Target Center,12772
+May 21,Golden State,Washington,76,74,Chase Center,18064
+May 21,Phoenix,Los Angeles,89,86,PHX Arena,8024
+May 22,Atlanta,Indiana,76,81,State Farm Arena,17044
+May 22,Chicago,New York,74,99,Wintrust Arena,9025
+May 23,Minnesota,Connecticut,76,70,Target Center,8224
+May 23,Las Vegas,Washington,75,72,Michelob ULTRA Arena,10509
+May 23,Los Angeles,Golden State,73,82,Crypto.com Arena,10857
+May 23,Seattle,Phoenix,77,70,Climate Pledge Arena,9091
+May 24,Indiana,New York,88,90,Gainbridge Fieldhouse,17274
+May 24,Atlanta,Dallas,83,75,Gateway Center Arena @ College Park,3265
+May 25,Atlanta,Connecticut,79,55,Gateway Center Arena @ College Park,3265
+May 25,Los Angeles,Chicago,91,78,Crypto.com Arena,11422
+May 25,Phoenix,Washington,68,62,PHX Arena,10065
+May 25,Seattle,Las Vegas,102,82,Climate Pledge Arena,10634
+May 27,Connecticut,Dallas,87,109,Mohegan Sun Arena,8910
+May 27,New York,Golden State,95,67,Barclays Center,14774
+May 27,Minnesota,Seattle,82,77,Target Center,7808
+May 27,Los Angeles,Atlanta,82,88,Crypto.com Arena,10797
+May 27,Phoenix,Chicago,94,89,PHX Arena,8818
+May 28,Washington,Indiana,83,77,CFG Bank Arena,11183
+May 29,New York,Golden State,82,77,Barclays Center,14951
+May 29,Chicago,Dallas,97,92,Wintrust Arena,9025
+May 30,Indiana,Connecticut,83,85,Gainbridge Fieldhouse,16213
+May 30,Washington,New York,63,85,CareFirst Arena,4200
+May 30,Las Vegas,Los Angeles,96,81,Michelob ULTRA Arena,10504
+May 30,Phoenix,Minnesota,71,74,PHX Arena,9043
+May 30,Seattle,Atlanta,87,94,Climate Pledge Arena,9666
+May 31,Dallas,Chicago,83,94,College Park Center,6251
+Jun 1,New York,Connecticut,100,52,Barclays Center,17415
+Jun 1,Los Angeles,Phoenix,80,85,Crypto.com Arena,11033
+Jun 1,Seattle,Las Vegas,70,75,Climate Pledge Arena,10201
+Jun 1,Golden State,Minnesota,75,86,Chase Center,18064
+Jun 3,Indiana,Washington,85,76,Gainbridge Fieldhouse,16013
+Jun 3,Minnesota,Phoenix,88,65,Target Center,8772
+Jun 3,Seattle,Dallas,83,77,Climate Pledge Arena,10252
+Jun 5,Washington,New York,78,86,CareFirst Arena,4200
+Jun 5,Phoenix,Golden State,86,77,PHX Arena,9943
+Jun 6,Connecticut,Atlanta,84,76,Mohegan Sun Arena,8078
+Jun 6,Dallas,Los Angeles,79,93,College Park Center,6007
+Jun 7,Golden State,Las Vegas,95,68,Chase Center,18064
+Jun 7,Chicago,Indiana,52,79,United Center,19496
+Jun 7,Phoenix,Seattle,77,89,PHX Arena,9876
+Jun 8,Washington,Connecticut,104,67,CareFirst Arena,4200
+Jun 8,Dallas,Minnesota,65,81,College Park Center,6162
+Jun 9,Los Angeles,Golden State,81,89,Crypto.com Arena,10921
+Jun 10,Atlanta,Indiana,77,58,Gateway Center Arena @ College Park,3265
+Jun 10,New York,Chicago,85,66,Barclays Center,16081
+Jun 11,Las Vegas,Los Angeles,89,97,Michelob ULTRA Arena,10417
+Jun 11,Phoenix,Dallas,93,80,PHX Arena,13001
+Jun 11,Seattle,Minnesota,94,84,Climate Pledge Arena,9722
+Jun 13,Atlanta,Chicago,88,70,Gateway Center Arena @ College Park,3296
+Jun 13,Las Vegas,Dallas,88,84,Michelob ULTRA Arena,10428
+Jun 14,Minnesota,Los Angeles,101,78,Target Center,10810
+Jun 14,Indiana,New York,102,88,Gainbridge Fieldhouse,17274
+Jun 14,Golden State,Seattle,76,70,Chase Center,18064
+Jun 15,Connecticut,Chicago,66,78,Mohegan Sun Arena,8451
+Jun 15,Washington,Atlanta,56,89,CareFirst Arena,4200
+Jun 15,Las Vegas,Phoenix,70,76,Michelob ULTRA Arena,10497
+Jun 17,Indiana,Connecticut,88,71,Gainbridge Fieldhouse,16284
+Jun 17,New York,Atlanta,86,81,Barclays Center,15149
+Jun 17,Chicago,Washington,72,79,Wintrust Arena,7579
+Jun 17,Dallas,Golden State,80,71,College Park Center,6061
+Jun 17,Minnesota,Las Vegas,76,62,Target Center,8802
+Jun 17,Los Angeles,Seattle,67,98,Crypto.com Arena,10581
+Jun 18,Connecticut,Phoenix,75,83,Mohegan Sun Arena,7864
+Jun 19,New York,Phoenix,81,89,Barclays Center,16383
+Jun 19,Golden State,Indiana,88,77,Chase Center,18064
+Jun 20,Atlanta,Washington,92,91,Gateway Center Arena @ College Park,3265
+Jun 20,Connecticut,Dallas,83,86,Mohegan Sun Arena,8910
+Jun 20,Las Vegas,Seattle,83,90,Michelob ULTRA Arena,10428
+Jun 21,Chicago,Phoenix,86,107,Wintrust Arena,7291
+Jun 21,Minnesota,Los Angeles,82,66,Target Center,8777
+Jun 22,Atlanta,Chicago,93,80,Gateway Center Arena @ College Park,3283
+Jun 22,Washington,Dallas,91,88,CareFirst Arena,4200
+Jun 22,Las Vegas,Indiana,89,81,T-Mobile Arena,18547
+Jun 22,Seattle,New York,89,79,Climate Pledge Arena,12500
+Jun 22,Golden State,Connecticut,87,63,Chase Center,18064
+Jun 24,Washington,Minnesota,68,64,CareFirst Arena,4200
+Jun 24,Chicago,Los Angeles,97,86,Wintrust Arena,8004
+Jun 24,Dallas,Atlanta,68,55,College Park Center,6251
+Jun 24,Seattle,Indiana,86,94,Climate Pledge Arena,18343
+Jun 25,Golden State,New York,78,81,Chase Center,18064
+Jun 25,Las Vegas,Connecticut,85,59,Michelob ULTRA Arena,10432
+Jun 26,Indiana,Los Angeles,75,85,Gainbridge Fieldhouse,17274
+Jun 26,Las Vegas,Washington,83,94,Michelob ULTRA Arena,10427
+Jun 27,Atlanta,Minnesota,92,96,Gateway Center Arena @ College Park,3265
+Jun 27,Dallas,Indiana,86,94,American Airlines Center,20409
+Jun 27,Golden State,Chicago,83,78,Chase Center,18064
+Jun 27,Phoenix,New York,106,91,PHX Arena,12009
+Jun 27,Seattle,Connecticut,97,81,Climate Pledge Arena,10776
+Jun 28,Dallas,Washington,79,71,College Park Center,6006
+Jun 29,Atlanta,New York,90,81,Gateway Center Arena @ College Park,3265
+Jun 29,Los Angeles,Chicago,85,92,Crypto.com Arena,13523
+Jun 29,Phoenix,Las Vegas,81,84,PHX Arena,13247
+Jun 29,Minnesota,Connecticut,102,63,Target Center,8821
+Jun 29,Golden State,Seattle,84,57,Chase Center,18064
+Jul 3,Indiana,Las Vegas,81,54,Gainbridge Fieldhouse,16509
+Jul 3,New York,Los Angeles,89,79,Barclays Center,15956
+Jul 3,Atlanta,Seattle,79,80,Gateway Center Arena @ College Park,3265
+Jul 3,Dallas,Phoenix,98,89,College Park Center,6162
+Jul 3,Minnesota,Washington,92,75,Target Center,8824
+Jul 5,Indiana,Los Angeles,87,89,Gainbridge Fieldhouse,17274
+Jul 5,Minnesota,Golden State,82,71,Target Center,8771
+Jul 6,New York,Seattle,70,79,Barclays Center,15515
+Jul 6,Connecticut,Las Vegas,68,86,Mohegan Sun Arena,8476
+Jul 6,Minnesota,Chicago,80,75,Target Center,8810
+Jul 7,Atlanta,Golden State,90,81,Gateway Center Arena @ College Park,3265
+Jul 7,Phoenix,Dallas,102,72,PHX Arena,11932
+Jul 8,Washington,Chicago,81,79,EagleBank Arena,9350
+Jul 8,New York,Las Vegas,87,78,Barclays Center,15041
+Jul 9,Connecticut,Seattle,93,83,Mohegan Sun Arena,7984
+Jul 9,Indiana,Golden State,61,80,Gainbridge Fieldhouse,16798
+Jul 9,Phoenix,Minnesota,79,71,PHX Arena,10083
+Jul 9,Chicago,Dallas,87,76,Wintrust Arena,9025
+Jul 10,Los Angeles,Minnesota,82,91,Crypto.com Arena,18199
+Jul 10,Washington,Las Vegas,70,68,EagleBank Arena,9350
+Jul 11,Indiana,Atlanta,99,82,Gainbridge Fieldhouse,16966
+Jul 11,Seattle,Connecticut,79,65,Climate Pledge Arena,9569
+Jul 12,Chicago,Minnesota,87,81,Wintrust Arena,9025
+Jul 12,Las Vegas,Golden State,104,102,Michelob ULTRA Arena,10488
+Jul 13,Indiana,Dallas,102,83,Gainbridge Fieldhouse,17274
+Jul 13,New York,Atlanta,79,72,Barclays Center,17265
+Jul 13,Los Angeles,Connecticut,92,88,Crypto.com Arena,12184
+Jul 13,Seattle,Washington,69,74,Climate Pledge Arena,11126
+Jul 14,Chicago,Minnesota,78,91,Wintrust Arena,8105
+Jul 14,Golden State,Phoenix,77,78,Chase Center,18064
+Jul 15,Connecticut,Indiana,77,85,TD Garden,19156
+Jul 15,Los Angeles,Washington,99,80,Crypto.com Arena,10787
+Jul 16,Chicago,Atlanta,49,86,Wintrust Arena,9025
+Jul 16,Minnesota,Phoenix,79,66,Target Center,16421
+Jul 16,Seattle,Golden State,67,58,Climate Pledge Arena,12500
+Jul 16,New York,Indiana,98,77,Barclays Center,17371
+Jul 16,Dallas,Las Vegas,86,90,College Park Center,6153
+Jul 22,Washington,Los Angeles,86,93,CareFirst Arena,4200
+Jul 22,New York,Indiana,98,84,Barclays Center,17365
+Jul 22,Minnesota,Chicago,91,68,Target Center,8821
+Jul 22,Las Vegas,Atlanta,87,72,Michelob ULTRA Arena,10414
+Jul 22,Seattle,Dallas,63,87,Climate Pledge Arena,12500
+Jul 23,Phoenix,Atlanta,79,90,PHX Arena,11850
+Jul 24,Connecticut,Los Angeles,86,101,Mohegan Sun Arena,7375
+Jul 24,Indiana,Las Vegas,80,70,Gainbridge Fieldhouse,16166
+Jul 24,Chicago,Seattle,57,95,Wintrust Arena,7750
+Jul 25,New York,Phoenix,89,76,Barclays Center,17515
+Jul 25,Minnesota,Las Vegas,109,78,Target Center,8810
+Jul 25,Golden State,Dallas,86,76,Chase Center,18064
+Jul 26,New York,Los Angeles,99,101,Barclays Center,16024
+Jul 26,Washington,Seattle,69,58,CareFirst Arena,4200
+Jul 27,Connecticut,Golden State,95,64,Mohegan Sun Arena,8294
+Jul 27,Chicago,Indiana,78,93,United Center,19601
+Jul 27,Dallas,Las Vegas,80,106,College Park Center,6251
+Jul 27,Washington,Phoenix,72,88,CareFirst Arena,4200
+Jul 27,Minnesota,Atlanta,86,90,Target Center,8788
+Jul 28,Connecticut,Seattle,85,101,Mohegan Sun Arena,7136
+Jul 28,Dallas,New York,92,82,College Park Center,6018
+Jul 29,Atlanta,Golden State,75,77,Gateway Center Arena @ College Park,3265
+Jul 29,Washington,Chicago,103,86,CareFirst Arena,4200
+Jul 29,Los Angeles,Las Vegas,74,89,Crypto.com Arena,12449
+Jul 30,Indiana,Phoenix,107,101,Gainbridge Fieldhouse,17274
+Jul 30,Dallas,Atlanta,85,88,College Park Center,5228
+Jul 30,Minnesota,New York,100,93,Target Center,10824
+Jul 31,Washington,Golden State,67,68,CareFirst Arena,4200
+Aug 1,Atlanta,Phoenix,95,72,Gateway Center Arena @ College Park,3283
+Aug 1,Connecticut,New York,78,62,Mohegan Sun Arena,8664
+Aug 1,Chicago,Golden State,66,73,Wintrust Arena,7714
+Aug 1,Dallas,Indiana,78,88,American Airlines Center,17857
+Aug 1,Seattle,Los Angeles,106,108,Climate Pledge Arena,11354
+Aug 2,Las Vegas,Minnesota,58,111,Michelob ULTRA Arena,10488
+Aug 3,Connecticut,New York,78,87,Mohegan Sun Arena,8747
+Aug 3,Atlanta,Washington,99,83,Gateway Center Arena @ College Park,3315
+Aug 3,Seattle,Indiana,74,78,Climate Pledge Arena,16819
+Aug 3,Chicago,Phoenix,67,83,Wintrust Arena,7081
+Aug 3,Las Vegas,Golden State,101,77,Michelob ULTRA Arena,10445
+Aug 5,New York,Dallas,85,76,Barclays Center,17306
+Aug 5,Chicago,Washington,78,64,Wintrust Arena,6572
+Aug 5,Los Angeles,Indiana,100,91,Crypto.com Arena,16035
+Aug 5,Phoenix,Connecticut,82,66,PHX Arena,8083
+Aug 5,Seattle,Minnesota,87,91,Climate Pledge Arena,10468
+Aug 6,Golden State,Las Vegas,72,78,Chase Center,18064
+Aug 7,Chicago,Atlanta,65,86,Wintrust Arena,7221
+Aug 7,Los Angeles,Connecticut,102,91,Crypto.com Arena,10780
+Aug 7,Phoenix,Indiana,95,60,PHX Arena,17071
+Aug 8,Dallas,New York,77,88,College Park Center,6251
+Aug 8,Minnesota,Washington,80,76,Target Center,8821
+Aug 8,Las Vegas,Seattle,90,86,Michelob ULTRA Arena,10415
+Aug 9,Indiana,Chicago,92,70,Gainbridge Fieldhouse,17274
+Aug 9,Golden State,Los Angeles,72,59,Chase Center,18064
+Aug 10,New York,Minnesota,71,83,Barclays Center,17343
+Aug 10,Dallas,Washington,78,91,College Park Center,6152
+Aug 10,Phoenix,Atlanta,66,74,PHX Arena,13953
+Aug 10,Los Angeles,Seattle,94,91,Crypto.com Arena,11796
+Aug 10,Las Vegas,Connecticut,94,86,Michelob ULTRA Arena,10407
+Aug 11,Golden State,Connecticut,74,57,Chase Center,18064
+Aug 12,Indiana,Dallas,80,81,Gainbridge Fieldhouse,16027
+Aug 12,Los Angeles,New York,97,105,Crypto.com Arena,11862
+Aug 13,Connecticut,Chicago,71,62,Mohegan Sun Arena,6848
+Aug 13,Washington,Golden State,83,88,CareFirst Arena,4200
+Aug 13,Las Vegas,New York,83,77,Michelob ULTRA Arena,10417
+Aug 13,Seattle,Atlanta,75,85,Climate Pledge Arena,10687
+Aug 15,Indiana,Washington,84,88,Gainbridge Fieldhouse,16006
+Aug 15,Chicago,Golden State,59,90,Wintrust Arena,7804
+Aug 15,Dallas,Los Angeles,96,97,College Park Center,6116
+Aug 15,Atlanta,Seattle,78,80,Rogers Arena,15892
+Aug 15,Phoenix,Las Vegas,83,86,PHX Arena,10850
+Aug 16,Minnesota,New York,86,80,Target Center,10810
+Aug 17,Connecticut,Indiana,93,99,Mohegan Sun Arena,8910
+Aug 17,Washington,Los Angeles,95,86,CareFirst Arena,4200
+Aug 17,Las Vegas,Dallas,106,87,Michelob ULTRA Arena,10418
+Aug 17,Seattle,Phoenix,82,85,Climate Pledge Arena,14169
+Aug 17,Golden State,Atlanta,63,79,Chase Center,18064
+Aug 19,New York,Minnesota,85,75,Barclays Center,16864
+Aug 19,Washington,Connecticut,69,80,CareFirst Arena,4200
+Aug 19,Chicago,Seattle,88,94,Wintrust Arena,6724
+Aug 19,Las Vegas,Atlanta,74,72,Michelob ULTRA Arena,10420
+Aug 19,Golden State,Phoenix,91,98,Chase Center,18064
+Aug 20,Los Angeles,Dallas,81,80,Crypto.com Arena,13598
+Aug 21,Connecticut,Washington,67,56,Mohegan Sun Arena,7144
+Aug 21,New York,Chicago,85,91,Barclays Center,15887
+Aug 21,Atlanta,Minnesota,75,73,Gateway Center Arena @ College Park,3265
+Aug 21,Las Vegas,Phoenix,83,61,Michelob ULTRA Arena,10460
+Aug 22,Indiana,Minnesota,90,95,Gainbridge Fieldhouse,15121
+Aug 22,Dallas,Seattle,60,95,College Park Center,6063
+Aug 22,Phoenix,Golden State,81,72,PHX Arena,10280
+Aug 23,Atlanta,New York,78,62,Gateway Center Arena @ College Park,3305
+Aug 23,Washington,Las Vegas,81,91,CareFirst Arena,4200
+Aug 23,Chicago,Connecticut,84,94,Wintrust Arena,8412
+Aug 24,Washington,Seattle,82,84,CareFirst Arena,4200
+Aug 24,Dallas,Golden State,81,90,College Park Center,6251
+Aug 24,Minnesota,Indiana,97,84,Target Center,15124
+Aug 25,New York,Connecticut,81,79,Barclays Center,15011
+Aug 25,Chicago,Las Vegas,74,79,Wintrust Arena,9103
+Aug 26,Indiana,Seattle,95,75,Gainbridge Fieldhouse,16737
+Aug 26,Los Angeles,Phoenix,84,92,Crypto.com Arena,10726
+Aug 27,Atlanta,Las Vegas,75,81,Gateway Center Arena @ College Park,3326
+Aug 27,Dallas,Connecticut,95,101,College Park Center,5710
+Aug 28,New York,Washington,89,63,Barclays Center,15015
+Aug 28,Minnesota,Seattle,79,93,Target Center,9810
+Aug 28,Phoenix,Chicago,83,79,PHX Arena,10445
+Aug 29,Atlanta,Dallas,100,78,Gateway Center Arena @ College Park,3268
+Aug 29,Los Angeles,Indiana,75,76,Crypto.com Arena,15419
+Aug 30,Connecticut,Minnesota,70,94,Mohegan Sun Arena,8910
+Aug 30,Golden State,Washington,99,62,Chase Center,18064
+Aug 30,Seattle,Chicago,79,69,Climate Pledge Arena,12500
+Aug 30,Phoenix,New York,80,63,PHX Arena,13252
+Aug 31,Los Angeles,Washington,81,78,Crypto.com Arena,12218
+Aug 31,Golden State,Indiana,75,63,Chase Center,18064
+Sep 1,Connecticut,Atlanta,76,93,Mohegan Sun Arena,8081
+Sep 1,Minnesota,Dallas,96,71,Target Center,10824
+Sep 1,Seattle,Los Angeles,85,91,Climate Pledge Arena,12500
+Sep 2,Golden State,New York,66,58,Chase Center,18064
+Sep 2,Phoenix,Indiana,85,79,PHX Arena,13132
+Sep 3,Atlanta,Los Angeles,86,75,Gateway Center Arena @ College Park,3265
+Sep 3,Chicago,Connecticut,88,64,Wintrust Arena,7195
+Sep 4,Washington,Phoenix,69,75,CareFirst Arena,4200
+Sep 4,Golden State,Dallas,84,80,Chase Center,18064
+Sep 4,Las Vegas,Minnesota,97,87,T-Mobile Arena,14656
+Sep 5,Atlanta,Los Angeles,104,85,Gateway Center Arena @ College Park,3314
+Sep 5,Indiana,Chicago,97,77,Gainbridge Fieldhouse,16012
+Sep 5,Seattle,New York,76,84,Climate Pledge Arena,12500
+Sep 6,Connecticut,Phoenix,87,84,Mohegan Sun Arena,8910
+Sep 6,Golden State,Minnesota,72,78,Chase Center,18064
+Sep 7,Washington,Indiana,65,94,CFG Bank Arena,11183
+Sep 7,Los Angeles,Dallas,91,77,Crypto.com Arena,13868
+Sep 7,Las Vegas,Chicago,80,66,T-Mobile Arena,17306
+Sep 8,Atlanta,Connecticut,87,62,Gateway Center Arena @ College Park,3319
+Sep 9,New York,Washington,75,66,Barclays Center,17532
+Sep 9,Indiana,Minnesota,83,72,Gainbridge Fieldhouse,15012
+Sep 9,Las Vegas,Chicago,92,61,T-Mobile Arena,15640
+Sep 9,Phoenix,Los Angeles,83,88,PHX Arena,13151
+Sep 9,Seattle,Golden State,74,73,Climate Pledge Arena,12500
+Sep 10,Connecticut,Atlanta,72,88,Mohegan Sun Arena,7508
+Sep 11,Chicago,New York,86,91,Wintrust Arena,8824
+Sep 11,Dallas,Phoenix,97,76,College Park Center,6251
+Sep 11,Minnesota,Golden State,72,53,Target Center,8824
+Sep 11,Los Angeles,Las Vegas,75,103,Crypto.com Arena,13484

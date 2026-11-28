@@ -1,0 +1,8 @@
+# B 题场景1 求解脚本依赖（code_01_cjl_v1.py）
+# 安装：pip install -r requirements.txt
+# 本机验证环境：Python 3.13.14
+ortools==9.15.6755
+pandas>=2.2
+numpy>=1.26
+openpyxl>=3.1
+xlrd>=2.0
