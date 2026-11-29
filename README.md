@@ -31,3 +31,7 @@ python 05_write/build_paper.py
 ```
 
 第二步依赖 `reportlab`。`01_read/review_format.py` 依赖 `pypdfium2`。两个包均可在当前 Codex 捆绑 Python 中运行。公开样本与原始数据已经下载，`01_read/fetch_public.py` 可重新拉取。最终 PDF 见 `output/pdf/Atlanta_Dream_ICM_D.pdf`。
+
+## B 题进展
+
+[钢包周转与行车排产的最新进展](runs/b_h095_latest/README.md)
